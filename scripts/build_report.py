@@ -467,12 +467,12 @@ def plate(model: dict, prefix: str, *, is_archive: bool, prev_link: str | None,
                        f'data-less="收起">展开其余 {len(model["fresh"]) - 5} 款</button></div>')
 
     playstyle_bars = "".join(
-        f'<div style="display:flex;align-items:center;gap:10px;margin:6px 0">'
-        f'<span style="width:150px;font-size:12.5px;color:var(--ink-2)">{esc(label)}</span>'
-        f'<span style="flex:1;height:6px;background:var(--flat-soft);border-radius:4px;overflow:hidden">'
-        f'<span style="display:block;height:100%;width:{round(n / max(1, model["playstyles"][0][1]) * 100)}%;'
-        f'background:var(--accent)"></span></span>'
-        f'<span style="font:600 11px/1 var(--mono);color:var(--muted);width:22px;text-align:right">{n}</span></div>'
+        f'<div class="psbar">'
+        f'<span class="psbar__label">{esc(label)}</span>'
+        f'<span class="psbar__track">'
+        f'<span class="psbar__fill" style="width:{round(n / max(1, model["playstyles"][0][1]) * 100)}%"></span>'
+        f'</span>'
+        f'<span class="psbar__val">{n}</span></div>'
         for label, n in model["playstyles"][:8]
     )
 
@@ -554,7 +554,7 @@ def plate(model: dict, prefix: str, *, is_archive: bool, prev_link: str | None,
   <section id="{pid('genres')}">
     <div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">玩法拆分</h2></div>
     <p class="sec-note">按品类拆开看免费与收入两侧，同一产品在不同榜的位置差异本身就是信息。</p>
-    <div style="display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start;margin-bottom:18px">
+    <div class="split2">
       <div class="method" style="padding:16px 18px">
         <h3 style="margin-bottom:10px">免费榜 Top 50 玩法分布</h3>
         {playstyle_bars}
