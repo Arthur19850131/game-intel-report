@@ -81,6 +81,9 @@ def main() -> int:
         riser_deltas = sorted((r["delta"] for r in model["risers"]), reverse=True)
         new_top_names = [r["name"] for r in model["new_top"]]
 
+        android = analysis.build_model(snapshot, prev, platform="android")
+        play_ok = bool(analysis.platform_charts(snapshot, "android"))
+
         checks = [
             ("渲染成功", len(html) > 50_000),
             ("模型：识别出 +28 与 +23", riser_deltas[:2] == [28, 23]),
@@ -91,7 +94,19 @@ def main() -> int:
             ("HTML：不再是基线叙事", "基线快照" not in html),
             ("模型：无前日时状态为 baseline",
              analysis._enrich(snapshot["charts"]["free_games"][:3], None, date(2026, 12, 8))[0]["status"] == "baseline"),
+            ("页面：默认平台为 Google Play",
+             'data-plate="android"' in html and '<button role="tab" data-plat="android" aria-selected="true"' in html),
+            ("页面：包含 iOS 视图", 'data-plate="ios"' in html and 'id="ios-free"' in html),
+            ("页面：平台切换器存在", 'data-plat-switch' in html),
         ]
+        if play_ok:
+            checks += [
+                ("Play 模型：有免费榜", len(android["free"]) > 0),
+                ("Play 模型：有收入榜", len(android["grossing"]) > 0),
+                ("Play 模型：平台标签正确", android["platform_label"] == "Google Play"),
+                ("Play 模型：不提供发行日期", android["supports_release"] is False),
+                ("HTML：出现 Play 应用链接", "play.google.com/store/apps/details" in html),
+            ]
         ok = True
         for label, passed in checks:
             print(("  PASS  " if passed else "  FAIL  ") + label)

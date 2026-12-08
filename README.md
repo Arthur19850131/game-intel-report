@@ -6,18 +6,19 @@
 
 ## 效果
 
-- 首页 `index.html`：当天日报（今日信号 / 图像速览 / 免费总榜 Top 50 / 榜单动态 / 玩法拆分 / 收入榜 / 厂商视角 / 来源口径）
+- 首页 `index.html`：双平台日报，标题下方可切换 **Google Play** / **iOS App Store**（默认 Google Play）
+- 每个平台各自包含：今日信号 / 图像速览 / 免费总榜 Top 50 / 榜单动态 / 玩法拆分 / 收入榜 / 厂商视角 / 来源口径
 - 存档 `archive/YYYY-MM-DD.html`：每天一份，可回看任意历史日期
 - 存档索引 `archive/index.html`
 
-单页自包含（CSS/JS 内联），可以直接双击打开，也可以丢到任意静态托管。
+单页自包含（CSS/JS 内联），可以直接双击打开，也可以丢到任意静态托管。两个平台的视图都渲染在同一份 HTML 里，切换是纯前端行为，不额外请求资源。
 
 ## 快速开始
 
 需要 Python 3.10+，无第三方依赖。
 
 ```bash
-# 1. 抓取当天快照 -> data/YYYY-MM-DD.json
+# 1. 抓取当天快照 -> data/YYYY-MM-DD.json（iOS + Google Play）
 python scripts/fetch_charts.py
 
 # 2. 渲染日报 -> index.html + archive/
@@ -31,22 +32,24 @@ python scripts/serve.py          # http://127.0.0.1:8765
 
 ```bash
 python scripts/fetch_charts.py --country jp          # 换区（us/jp/kr/gb/hk/tw/sg…）
+python scripts/fetch_charts.py --no-google-play      # 只抓 iOS
 python scripts/build_report.py --date 2026-12-08     # 指定某天
 python scripts/build_report.py --all                 # 全量重建存档
-python scripts/selfcheck.py                          # 端到端自检（验证变化计算与渲染）
+python scripts/selfcheck.py                          # 端到端自检（变化计算 + 双平台渲染）
 ```
 
 ## 目录结构
 
 ```
 game-intel-report/
-├── index.html                 # 最新日报（生成物）
+├── index.html                 # 最新日报（生成物，双平台）
 ├── archive/                   # 每日存档 + 存档索引（生成物）
-├── data/YYYY-MM-DD.json       # 每日原始快照（抓取物，用于算变化）
+├── data/YYYY-MM-DD.json       # 每日原始快照（抓取物，含 charts=iOS / play=Google Play）
 ├── scripts/
-│   ├── fetch_charts.py        # 抓取 App Store 榜单 -> data/
-│   ├── analysis.py            # 排名对比、玩法归类、厂商聚合
-│   ├── build_report.py        # 渲染 HTML（单页内联）
+│   ├── fetch_charts.py        # 抓取两平台榜单 -> data/
+│   ├── play_api.py            # Google Play 榜单接口客户端
+│   ├── analysis.py            # 排名对比、玩法归类、厂商聚合（按平台建模）
+│   ├── build_report.py        # 渲染 HTML（单页内联，双平台视图 + 切换器）
 │   ├── theme.py               # 样式与前端交互
 │   ├── serve.py               # 本地预览服务器
 │   └── selfcheck.py           # 端到端自检
@@ -57,12 +60,13 @@ game-intel-report/
 
 | 项目 | 说明 |
 | --- | --- |
-| 主数据源 | Apple App Store 官方 RSS（`itunes.apple.com/.../rss/topfreeapplications\|topgrossingapplications`），公开、免密钥 |
-| 覆盖榜单 | 14 张：游戏免费/收入总榜（Top 100）+ 益智、策略、RPG、休闲、模拟、棋牌、卡牌各 50 |
-| 排名变化 | 与 `data/` 中最近一个历史快照同榜对比；首日无对照时标注「基线」 |
-| 新游 | 商店发行日期距快照 ≤30 天且已上榜 |
+| iOS 数据源 | Apple App Store 官方 RSS（`itunes.apple.com/.../rss/topfreeapplications\|topgrossingapplications`），公开、免密钥 |
+| Google Play 数据源 | Play 商店自身的榜单接口（`play.google.com/_/PlayStoreUi/data/batchexecute`，rpcid `vyAe2`），免密钥；Play 网页榜单是客户端渲染的，这个接口就是页面自己用的那一个，排序与 Play Store 的 Top Charts 一致 |
+| 覆盖榜单 | 两平台各 14 张：游戏免费/收入总榜（各 100 名，页面展示前 50）+ 益智、策略、RPG、休闲、模拟、棋牌、卡牌各 50 |
+| 排名变化 | 与 `data/` 中最近一个历史快照**同平台同榜**对比；首日无对照时标注「基线」 |
+| 新游 | 仅 iOS：商店发行日期距快照 ≤30 天且已上榜。Play 榜单接口不返回发行日期，因此 Play 视图改用「收入榜 Top 10」卡片 |
 | 玩法族群 | 按产品名关键词 + 已知产品映射归类，仅用于快速扫描，不等同官方分类 |
-| Google Play | 可选。该域名在部分网络（尤其国内）不可达，抓取脚本会探测并降级；报告以 iOS 榜单为准 |
+| 降级策略 | 任一平台抓取失败都不会中断构建：iOS 失败则整份跳过，Play 失败则列出提示并在页面顶部标注，iOS 视图不受影响 |
 
 首次运行只有一份快照，页面上变化列显示「基线」，属于正常现象——第二天再抓一次，新进 Top30、上升 ≥6 位、排名涨跌都会自动出现。想立刻验证这条链路，跑 `python scripts/selfcheck.py`。
 
@@ -106,18 +110,21 @@ git push origin main
 
 ### 已知限制
 
-- **仓库会慢慢变大**：每天新增约 0.4 MB 的 `data/*.json` 快照。一年约 150 MB。介意的话，定期删掉几年前的 `data/` 和 `archive/` 旧文件即可（删掉后那些日期的「排名变化」会变成基线）。
+- **仓库会慢慢变大**：每天新增约 0.8 MB 的 `data/*.json` 快照（双平台后约为原来的两倍），页面 HTML 约 0.45 MB（两个平台视图同一份文件）。一年约 300 MB。介意的话，定期删掉几年前的 `data/` 和 `archive/` 旧文件即可（删掉后那些日期的「排名变化」会变成基线）。
 - **时区**：报告日期按北京时间（Asia/Shanghai）取，cron 按 UTC 写，改时间请同时换算。
-- **免费额度**：公开仓库的 Actions 不计费；每天一次跑约 1 分钟。
+- **免费额度**：公开仓库的 Actions 不计费；每天一次跑约 1–2 分钟（Play 14 张榜单串行抓取）。
 - **仓库公开**：免费版 Pages 需要公开仓库，因此 `data/` 历史快照与页面源码均可被公开访问。只放榜单数据，不含隐私内容。
+- **Play 无发行日期**：该接口不返回 release date，所以 Play 视图没有「30 天内新游」，用「收入榜 Top 10」替代；其余指标（新进、上升、双榜、玩法、厂商）与 iOS 一致。
+- **接口非公开文档**：Play 用的是商店前端自己调用的接口，Google 若改协议，`play_api.py` 需要跟着更新；届时页面会自动降级为「Play 数据缺失 + 提示」，不会把整站搞挂。
 
 ## 定制
 
 - **换地区/平台**：`fetch_charts.py` 的 `--country`；韩国、日本、台湾等区差异明显，适合做区域对比。
-- **加/减榜单**：`fetch_charts.py` 里 `CHARTS` 字典（feed 类型 + genre id + 条数）。
-- **genre id**：已核对 Apple 真实返回值，见 `GENRES`（Puzzle=7012、Strategy=7017、RPG=7014…）。
+- **加/减榜单**：`CHARTS`（iOS，feed 类型 + genre id + 条数）与 `PLAY_CHARTS`（Play，collection + category + 条数）两张表，键名一致即会在同一板块并列展示。
+- **genre id（iOS）**：已核对 Apple 真实返回值，见 `GENRES`（Puzzle=7012、Strategy=7017、RPG=7014…）。
+- **Play 分类**：见 `play_api.py` 的 `CATEGORIES`（`GAME_PUZZLE`、`GAME_STRATEGY`…），与 Play 商店分类 id 一致。
 - **玩法关键词**：`analysis.py` 的 `PLAYSTYLES`（顺序即优先级）与 `TITLE_STYLES`（按产品名精确映射）。
-- **视觉**：`theme.py` 的 CSS 变量（`--brand` / `--accent` / 字体栈）。
+- **视觉**：`theme.py` 的 CSS 变量（`--brand` / `--accent` / 字体栈）；平台切换器样式见 `.seg--plat`。
 
 ## 许可
 

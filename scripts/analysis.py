@@ -324,10 +324,32 @@ def _moves(rows: list[dict], top_n: int = 30, min_gain: int = 6) -> tuple[list, 
     return new_top, risers
 
 
-def build_model(snapshot: dict, prev: dict | None, archive: list[str] | None = None) -> dict:
+PLATFORM_LABELS = {
+    "ios": "iOS App Store",
+    "android": "Google Play",
+}
+
+PLATFORM_SOURCES = {
+    "ios": "Apple App Store 官方 RSS（itunes.apple.com）",
+    "android": "Google Play 官方榜单接口（batchexecute / rpcid=vyAe2）",
+}
+
+
+def platform_charts(snapshot: dict | None, platform: str) -> dict:
+    """Charts for one platform. Older snapshots only carry iOS data."""
+    if not snapshot:
+        return {}
+    if platform == "ios":
+        return snapshot.get("charts") or {}
+    return (snapshot.get("play") or {}).get("charts") or {}
+
+
+def build_model(snapshot: dict, prev: dict | None, archive: list[str] | None = None,
+                platform: str = "ios") -> dict:
     day = date.fromisoformat(snapshot["date"])
-    prev_charts = (prev or {}).get("charts", {})
-    charts = snapshot["charts"]
+    charts = platform_charts(snapshot, platform)
+    prev_charts = platform_charts(prev, platform)
+    has_prev = bool(prev_charts)
 
     free = _enrich(charts.get("free_games", []), prev_charts.get("free_games"), day)
     grossing = _enrich(charts.get("grossing_games", []), prev_charts.get("grossing_games"), day)
@@ -378,17 +400,23 @@ def build_model(snapshot: dict, prev: dict | None, archive: list[str] | None = N
         playstyle_counts[r["playstyle"]] = playstyle_counts.get(r["playstyle"], 0) + 1
     playstyles = sorted(playstyle_counts.items(), key=lambda kv: -kv[1])
 
+    play_meta = snapshot.get("play") or {}
     return {
         "date": snapshot["date"],
         "date_obj": day,
+        "platform": platform,
+        "platform_label": PLATFORM_LABELS.get(platform, platform),
+        "supports_release": platform == "ios",
         "country": snapshot.get("country", "us"),
         "country_label": COUNTRY_LABELS.get(snapshot.get("country", "us"), snapshot.get("country", "").upper()),
-        "source": snapshot.get("source", ""),
-        "fetched_at": snapshot.get("fetched_at", ""),
+        "source": PLATFORM_SOURCES.get(platform) or snapshot.get("source", ""),
+        "fetched_at": (play_meta.get("fetched_at") if platform == "android" else None) or snapshot.get("fetched_at", ""),
         "fetched_at_local": snapshot.get("fetched_at_local", ""),
-        "has_prev": bool(prev),
-        "prev_date": (prev or {}).get("date"),
-        "google_play": snapshot.get("google_play", {}),
+        "has_prev": has_prev,
+        "prev_date": (prev or {}).get("date") if has_prev else None,
+        "play": play_meta,
+        "play_status": play_meta.get("status", "skipped"),
+        "play_note": play_meta.get("note", ""),
         "free": free,
         "grossing": grossing,
         "new_top": new_top,

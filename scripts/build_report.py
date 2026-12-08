@@ -318,29 +318,44 @@ def publishers_table(model: dict) -> str:
 
 
 def method_block(model: dict) -> str:
-    gp = model.get("google_play") or {}
-    gp_line = {
-        "reachable": "Google Play 页面可访问，可扩展采集（当前版本以 iOS 榜单为准）。",
-        "unavailable": "Google Play 在当前网络不可达（连接被重置），本报告以 iOS 榜单为口径；如需补充，可在可访问网络下运行采集脚本。",
-        "skipped": "本次未探测 Google Play。",
-    }.get(gp.get("status", "skipped"), "")
+    platform = model["platform"]
+    if platform == "android":
+        play_note = {
+            "ok": "本次 Play 榜单全部抓取成功。",
+            "partial": f"{model.get('play_note') or '部分榜单抓取失败'}，缺失的榜单在页面中显示为「暂无数据」。",
+            "unavailable": "本次 Play 接口不可达，Play 视图仅显示缺失提示，iOS 视图不受影响。",
+            "skipped": "本次未采集 Google Play 数据。",
+        }.get(model.get("play_status", "skipped"), "")
+        extra = f"""
+          <li><b>Google Play 口径：</b>榜单直接取自 Play 商店自身的榜单接口，排序与 Play Store 的 Top Charts 一致；接口单榜返回 100 名，页面展示前 50。</li>
+          <li><b>发行日期：</b>该接口不返回发行日期，因此 Play 视图不提供「30 天内新游」，改用「收入榜 Top 10」卡片；排名变化、新进 Top30、上升幅度均照常计算。</li>
+          <li><b>采集状态：</b>{esc(play_note)}</li>"""
+    else:
+        extra = """
+          <li><b>新游：</b>商店发行日期距快照日期 30 天以内，且进入收录榜单。</li>
+          <li><b>Google Play：</b>Play 数据在独立视图呈现，可点标题下方切换器查看。</li>"""
+
     return f"""
       <div class="method">
         <h3>口径与来源</h3>
         <ul>
           <li><b>数据来源：</b>{esc(model['source'])}，公开榜单接口，无需密钥。</li>
-          <li><b>地区 / 平台：</b>{esc(model['country_label'])} · iOS App Store。</li>
-          <li><b>抓取时间：</b>{esc(model['fetched_at_local'])}（北京时间）。榜单由 Apple 侧滚动更新，官方未公布刷新间隔。</li>
-          <li><b>排名变化：</b>与最近一个历史快照（{esc(model['prev_date'] or '无')}）同榜对比；跨榜不做换算。</li>
-          <li><b>新游：</b>商店发行日期距快照日期 30 天以内，且进入收录榜单。</li>
+          <li><b>地区 / 平台：</b>{esc(model['country_label'])} · {esc(model['platform_label'])}。</li>
+          <li><b>抓取时间：</b>{esc(model['fetched_at_local'])}（北京时间）。榜单由平台侧滚动更新，官方未公布刷新间隔。</li>
+          <li><b>排名变化：</b>与最近一个历史快照（{esc(model['prev_date'] or '无')}）同榜对比；跨榜、跨平台均不做换算。</li>
+          {extra}
           <li><b>玩法族群：</b>按产品名关键词归类，仅用于快速扫描，不等于商店官方分类。</li>
-          <li><b>Google Play：</b>{esc(gp_line)}</li>
         </ul>
-        <p style="margin-top:12px;color:var(--faint)">采集脚本 <code>scripts/fetch_charts.py</code> · 渲染脚本 <code>scripts/build_report.py</code> · 每日快照存于 <code>data/</code>。</p>
+        <p style="margin-top:12px;color:var(--faint)">采集脚本 <code>scripts/fetch_charts.py</code> · Play 客户端 <code>scripts/play_api.py</code> · 渲染脚本 <code>scripts/build_report.py</code> · 每日快照存于 <code>data/</code>。</p>
       </div>"""
 
 
-def page(model: dict, *, is_archive: bool, prev_link: str | None, next_link: str | None) -> str:
+def plate(model: dict, prefix: str, *, is_archive: bool, prev_link: str | None,
+          next_link: str | None) -> str:
+    """One platform's full view: hero, KPIs and the eight sections."""
+    def pid(name: str) -> str:
+        return f"{prefix}-{name}"
+
     d: date = model["date_obj"]
     n_charts = len([k for k, v in model["boards"].items() if v])
     n_rows = sum(len(v) for v in model["boards"].values())
@@ -362,18 +377,18 @@ def page(model: dict, *, is_archive: bool, prev_link: str | None, next_link: str
 
     empty_prev = "首个基线快照，明日自动对比。" if not model["has_prev"] else "今日无新增。"
 
-    nav_html = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in NAV)
-    if is_archive:
-        nav_html = '<a href="../index.html">← 最新日报</a>' + nav_html
-
     archive_link = ('<a class="pill" href="archive/index.html">全部存档</a>' if not is_archive
                     else '<a class="pill" href="index.html">存档索引</a>')
-
     prev_btn = f'<a class="pill" href="{esc(prev_link)}">← 前一日</a>' if prev_link else ""
     next_btn = f'<a class="pill" href="{esc(next_link)}">后一日 →</a>' if next_link else ""
 
     top_free = model["free"][0] if model["free"] else None
     top_gross = model["grossing"][0] if model["grossing"] else None
+
+    def top_gross_kpi() -> tuple[str, str, str, bool]:
+        if top_gross:
+            return ("kpi--down", "收入榜第 1", esc(top_gross["name"]), esc(top_gross["publisher"]), True)
+        return ("kpi--down", "收入榜第 1", "—", "无数据", False)
 
     if model["has_prev"]:
         kpis = [
@@ -381,15 +396,18 @@ def page(model: dict, *, is_archive: bool, prev_link: str | None, next_link: str
              esc(top_free["publisher"]) if top_free else "无数据", True),
             ("kpi--up", "新进 Top30", str(len(model["new_top"])), "较上一快照跃入前 30", False),
             ("kpi--new", "上升 ≥6 位", str(len(model["risers"])), "同榜排名显著上行", False),
-            ("kpi--down", "30 天内新游", str(len(model["fresh"])), "发行 30 天内已上榜", False),
         ]
+        if model["supports_release"]:
+            kpis.append(("kpi--down", "30 天内新游", str(len(model["fresh"])), "发行 30 天内已上榜", False))
+        else:
+            kpis.append(top_gross_kpi())
     else:
         kpis = [
             ("kpi--accent", "免费榜第 1", esc(top_free["name"]) if top_free else "—",
              esc(top_free["publisher"]) if top_free else "无数据", True),
             ("kpi--up", "免费 + 收入双榜", str(len(model["dual"])), "同时进入两侧前 50", False),
-            ("kpi--new", "30 天内新游", str(len(model["fresh"])), "发行 30 天内已上榜", False),
-            ("kpi--down", "收录榜单", str(n_charts), f"共 {n_rows} 条排名记录", False),
+            ("kpi--new", "覆盖榜单", str(n_charts), f"共 {n_rows} 条排名记录", False),
+            top_gross_kpi(),
         ]
     kpi_html = "".join(
         f'<div class="kpi {cls}"><div class="kpi__label">{esc(lbl)}</div>'
@@ -398,14 +416,22 @@ def page(model: dict, *, is_archive: bool, prev_link: str | None, next_link: str
         for cls, lbl, val, hint, big in kpis
     )
 
+    if model["platform"] == "ios":
+        third_card = signal_card(pid("sig-fresh"), len(model["fresh"]), "30 天内新游",
+                                 "商店发行日期距今 30 天内且已上榜", model["fresh"], "accent",
+                                 "暂无新游上榜。")
+    else:
+        top10 = model["grossing"][:10]
+        third_card = signal_card(pid("sig-gross"), len(top10), "收入榜 Top 10",
+                                 "Play 收入榜前 10，看长期承接", top10, "accent", "暂无收入榜数据。")
+
     signals = "".join([
-        signal_card("sig-new", len(model["new_top"]), "新进 Top30",
+        signal_card(pid("sig-new"), len(model["new_top"]), "新进 Top30",
                     "昨日在前 30 名之外，今日进入前 30", model["new_top"], "new", empty_prev),
-        signal_card("sig-rise", len(model["risers"]), "上升 ≥6 位",
+        signal_card(pid("sig-rise"), len(model["risers"]), "上升 ≥6 位",
                     "同榜较上一快照上升至少 6 位", model["risers"], "up", empty_prev),
-        signal_card("sig-fresh", len(model["fresh"]), "30 天内新游",
-                    "商店发行日期距今 30 天内且已上榜", model["fresh"], "accent", "暂无新游上榜。"),
-        signal_card("sig-dual", len(model["dual"]), "免费 + 收入双榜",
+        third_card,
+        signal_card(pid("sig-dual"), len(model["dual"]), "免费 + 收入双榜",
                     "同时进入免费榜与收入榜前 50", model["dual"], "down", "暂无同时登榜产品。"),
     ])
 
@@ -417,9 +443,10 @@ def page(model: dict, *, is_archive: bool, prev_link: str | None, next_link: str
             f'<div class="sig__pub">{esc(r["publisher"])}</div></div>{chip(r)}</li>'
             for i, r in enumerate(model["risers"][5:15], 6)
         )
-        moves_extra = (f'<div id="more-risers" hidden><ul>{extra}</ul></div>'
+        more_id = pid("more-risers")
+        moves_extra = (f'<div id="{more_id}" hidden><ul>{extra}</ul></div>'
                        f'<div style="padding:10px 16px;border-top:1px solid var(--line)">'
-                       f'<button class="tab" data-expand="#more-risers" '
+                       f'<button class="tab" data-expand="#{more_id}" '
                        f'data-more="展开其余 {len(model["risers"]) - 5} 款" '
                        f'data-less="收起">展开其余 {len(model["risers"]) - 5} 款</button></div>')
 
@@ -432,9 +459,10 @@ def page(model: dict, *, is_archive: bool, prev_link: str | None, next_link: str
             f'</div>{chip(r)}</li>'
             for i, r in enumerate(model["fresh"][5:12], 6)
         )
-        fresh_extra = (f'<div id="more-fresh" hidden><ul>{extra}</ul></div>'
+        more_id = pid("more-fresh")
+        fresh_extra = (f'<div id="{more_id}" hidden><ul>{extra}</ul></div>'
                        f'<div style="padding:10px 16px;border-top:1px solid var(--line)">'
-                       f'<button class="tab" data-expand="#more-fresh" '
+                       f'<button class="tab" data-expand="#{more_id}" '
                        f'data-more="展开其余 {len(model["fresh"]) - 5} 款" '
                        f'data-less="收起">展开其余 {len(model["fresh"]) - 5} 款</button></div>')
 
@@ -448,16 +476,172 @@ def page(model: dict, *, is_archive: bool, prev_link: str | None, next_link: str
         for label, n in model["playstyles"][:8]
     )
 
+    notice = ""
+    if model["platform"] == "android" and model.get("play_status") not in (None, "ok"):
+        tone = "warn" if model.get("play_status") == "partial" else "bad"
+        notice = (f'<div class="notice notice--{tone}"><b>Google Play 采集提示：</b>'
+                  f'{esc(model.get("play_note") or "部分榜单缺失")}</div>')
+
+    return f"""
+  {notice}
+  <section class="hero" id="{pid('top')}">
+    <div class="hero__grid">
+      <div>
+        <div class="kicker">{esc(model['platform_label'])} · Daily Brief · {esc(model['date'])}</div>
+        <h1 class="hero__title">{esc(headline)}</h1>
+        <p class="hero__lede">{esc(model['country_label'])}游戏榜单快照 · 抓取时间 <b>{esc(model['fetched_at_local'])}</b>（北京时间）；官方未提供榜单刷新间隔。{count_line}</p>
+      </div>
+      <aside class="hero__side">
+        <dl>
+          <dt>日报日期</dt><dd>{esc(model['date'])}</dd>
+          <dt>地区</dt><dd>{esc(model['country_label'])}</dd>
+          <dt>平台</dt><dd>{esc(model['platform_label'])}</dd>
+          <dt>榜单源</dt><dd>{esc(model['platform_label'])} 官方接口</dd>
+          <dt>对照快照</dt><dd>{esc(model['prev_date'] or '基线')}</dd>
+          <dt>覆盖榜单</dt><dd>{n_charts} 张 / {n_rows} 条</dd>
+        </dl>
+      </aside>
+    </div>
+    <div class="kpis">{kpi_html}</div>
+  </section>
+
+  <section id="{pid('summary')}">
+    <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">今日信号</h2></div>
+    <p class="sec-note">每条信号都对应具体产品：先看图标、名称与排名，再下钻到完整榜单。</p>
+    <div class="signals">
+      {signals}
+    </div>
+  </section>
+
+  <section id="{pid('gallery')}">
+    <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">图像速览</h2></div>
+    <p class="sec-note">今天最值得先看的产品与位置，点开直达商店页。</p>
+    {gallery(model)}
+  </section>
+
+  <section id="{pid('free')}">
+    <div class="sec-head">
+      <span class="sec-num">03</span><h2 class="sec-title">游戏免费总榜 Top 50</h2>
+      <div class="sec-tools"><span class="pill">{esc(model['country_label'])} · {esc(model['platform_label'])}</span></div>
+    </div>
+    <p class="sec-note">不按品类过滤，先看整体免费榜的位置与移动方向；「读数」列是玩法层的快速提示。</p>
+    {chart_table(model['free'], 'free')}
+  </section>
+
+  <section id="{pid('moves')}">
+    <div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">榜单动态</h2></div>
+    <p class="sec-note">只保留经过前后快照核验的变化，避免把未核验波动写成结论。</p>
+    <div class="signals">
+      <article class="sig">
+        <div class="sig__head">
+          <div class="sig__n" style="color:var(--up)">{len(model['risers'])}</div>
+          <div><div class="sig__t">上升榜（≥6 位）</div><div class="sig__d">同榜对比，按上升幅度排序</div></div>
+        </div>
+        {move_list(model['risers'][:5], empty_prev)}
+        {moves_extra}
+      </article>
+      <article class="sig">
+        <div class="sig__head">
+          <div class="sig__n" style="color:var(--accent)">{len(model['fresh']) if model['supports_release'] else len(model['grossing'][:10])}</div>
+          <div><div class="sig__t">{'新游上榜（30 天内）' if model['supports_release'] else '收入榜前 10'}</div>
+          <div class="sig__d">{'发行日期距快照 ≤30 天' if model['supports_release'] else 'Play 收入榜当前前 10 名'}</div></div>
+        </div>
+        {(move_list(model['fresh'][:5], '暂无新游上榜。', with_days=True) + fresh_extra) if model['supports_release'] else move_list(model['grossing'][:5], '暂无收入榜数据。')}
+      </article>
+    </div>
+  </section>
+
+  <section id="{pid('genres')}">
+    <div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">玩法拆分</h2></div>
+    <p class="sec-note">按品类拆开看免费与收入两侧，同一产品在不同榜的位置差异本身就是信息。</p>
+    <div style="display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start;margin-bottom:18px">
+      <div class="method" style="padding:16px 18px">
+        <h3 style="margin-bottom:10px">免费榜 Top 50 玩法分布</h3>
+        {playstyle_bars}
+      </div>
+      <div class="method" style="padding:16px 18px">
+        <h3 style="margin-bottom:6px">怎么读这张表</h3>
+        <p>玩法标签由产品名关键词归类，用于快速扫面；判断产品力仍要回到首局体验、关卡产能与商业化设计。</p>
+      </div>
+    </div>
+    {boards_section(model)}
+  </section>
+
+  <section id="{pid('grossing')}">
+    <div class="sec-head">
+      <span class="sec-num">06</span><h2 class="sec-title">游戏收入榜 Top 50</h2>
+      <div class="sec-tools"><span class="pill">{esc(model['platform_label'])} · {esc(model['country_label'])}</span></div>
+    </div>
+    <p class="sec-note">收入榜看长期承接：题材包装、活动排期、礼包与赛季节奏。</p>
+    {chart_table(model['grossing'], 'grossing')}
+  </section>
+
+  <section id="{pid('publishers')}">
+    <div class="sec-head"><span class="sec-num">07</span><h2 class="sec-title">厂商视角</h2></div>
+    <p class="sec-note">按免费榜与收入榜前 50 合并统计，看在榜产品数与最佳排名。</p>
+    {publishers_table(model)}
+  </section>
+
+  <section id="{pid('method')}">
+    <div class="sec-head"><span class="sec-num">08</span><h2 class="sec-title">来源口径</h2></div>
+    {method_block(model)}
+  </section>
+
+  <div class="footer">
+    <span>生成于 {esc(model['fetched_at_local'])} · {esc(model['platform_label'])} · {esc(SITE_TITLE)}</span>
+    <a href="#{pid('top')}" class="toTop">回到顶部 ↑</a>
+  </div>"""
+
+
+def page(models: dict[str, dict], *, is_archive: bool, prev_link: str | None,
+         next_link: str | None) -> str:
+    """Document shell: header with the platform switch, then one plate per platform."""
+    order = [p for p in ("android", "ios") if models.get(p)]
+    if not order:
+        raise ValueError("no platform model to render")
+    default = order[0]
+    primary = models[default]
+    d: date = primary["date_obj"]
+
+    switch = "".join(
+        f'<button role="tab" data-plat="{p}" aria-selected="{"true" if p == default else "false"}">'
+        f'{esc(models[p]["platform_label"])}</button>'
+        for p in order
+    )
+
+    navs = []
+    for p in order:
+        links = "".join(f'<a href="#{p}-{i}">{esc(t)}</a>' for i, t in NAV)
+        if is_archive:
+            links = '<a href="../index.html">← 最新日报</a>' + links
+        hidden = "" if p == default else " hidden"
+        navs.append(f'<nav class="nav" data-nav="{p}"{hidden}>{links}</nav>')
+
+    archive_link = ('<a class="pill" href="archive/index.html">全部存档</a>' if not is_archive
+                    else '<a class="pill" href="index.html">存档索引</a>')
+    prev_btn = f'<a class="pill" href="{esc(prev_link)}">← 前一日</a>' if prev_link else ""
+    next_btn = f'<a class="pill" href="{esc(next_link)}">后一日 →</a>' if next_link else ""
+
+    plates = "".join(
+        f'<div class="plate" data-plate="{p}"{"" if p == default else " hidden"}>'
+        + plate(models[p], p, is_archive=is_archive, prev_link=prev_link, next_link=next_link)
+        + "</div>"
+        for p in order
+    )
+
+    desc = (f"{primary['country_label']} iOS 与 Google Play 游戏榜单日报，{primary['date']}。"
+            f"免费榜、收入榜、玩法拆分与厂商视角，可切换平台查看。")
+
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(SITE_TITLE)} · {esc(model['date'])}</title>
-<meta name="description" content="{esc(model['country_label'])} iOS 游戏榜单日报，{esc(model['date'])}。免费榜、收入榜、玩法拆分与厂商视角。">
+<title>{esc(SITE_TITLE)} · {esc(primary['date'])}</title>
+<meta name="description" content="{esc(desc)}">
 <meta property="og:type" content="article">
-<meta property="og:title" content="{esc(SITE_TITLE)} · {esc(model['date'])}">
-<meta property="og:description" content="{esc(headline)}">
+<meta property="og:title" content="{esc(SITE_TITLE)} · {esc(primary['date'])}">
+<meta property="og:description" content="{esc(desc)}">
 <meta name="theme-color" content="#16233c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316233c'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='24' font-weight='700' fill='%23fff' text-anchor='middle'%3EGI%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>
@@ -474,124 +658,21 @@ def page(model: dict, *, is_archive: bool, prev_link: str | None, next_link: str
         </div>
       </div>
       <div class="topbar__meta">
-        <span class="pill pill--ink">{esc(model['date'])} {esc(analysis.weekday_cn(d))}</span>
-        <span class="pill">{esc(model['country_label'])}</span>
-        <span class="pill">iOS</span>
+        <span class="pill pill--ink">{esc(primary['date'])} {esc(analysis.weekday_cn(d))}</span>
+        <span class="pill">{esc(primary['country_label'])}</span>
         {prev_btn}{next_btn}{archive_link}
       </div>
     </div>
-    <nav class="nav">{nav_html}</nav>
+    <div class="platbar">
+      <div class="seg seg--plat" data-plat-switch role="tablist" aria-label="选择平台">{switch}</div>
+      <span class="platbar__hint">切换平台查看同一天的 iOS 与 Google Play 榜单</span>
+    </div>
+    {''.join(navs)}
   </div>
 </header>
 
 <main class="wrap">
-  <section class="hero" id="top">
-    <div class="hero__grid">
-      <div>
-        <div class="kicker">Daily Brief · {esc(model['date'])}</div>
-        <h1 class="hero__title">{esc(headline)}</h1>
-        <p class="hero__lede">{esc(model['country_label'])}游戏榜单快照 · 抓取时间 <b>{esc(model['fetched_at_local'])}</b>（北京时间）；官方未提供榜单刷新间隔。{count_line}</p>
-      </div>
-      <aside class="hero__side">
-        <dl>
-          <dt>日报日期</dt><dd>{esc(model['date'])}</dd>
-          <dt>地区</dt><dd>{esc(model['country_label'])}</dd>
-          <dt>平台</dt><dd>iOS App Store</dd>
-          <dt>榜单源</dt><dd>Apple 官方 RSS</dd>
-          <dt>对照快照</dt><dd>{esc(model['prev_date'] or '基线')}</dd>
-          <dt>覆盖榜单</dt><dd>{n_charts} 张 / {n_rows} 条</dd>
-        </dl>
-      </aside>
-    </div>
-    <div class="kpis">{kpi_html}</div>
-  </section>
-
-  <section id="summary">
-    <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">今日信号</h2></div>
-    <p class="sec-note">每条信号都对应具体产品：先看图标、名称与排名，再下钻到完整榜单。</p>
-    <div class="signals">
-      {signals}
-    </div>
-  </section>
-
-  <section id="gallery">
-    <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">图像速览</h2></div>
-    <p class="sec-note">今天最值得先看的产品与位置，点开直达商店页。</p>
-    {gallery(model)}
-  </section>
-
-  <section id="free">
-    <div class="sec-head">
-      <span class="sec-num">03</span><h2 class="sec-title">游戏免费总榜 Top 50</h2>
-      <div class="sec-tools"><span class="pill">{esc(model['country_label'])} · iOS</span></div>
-    </div>
-    <p class="sec-note">不按品类过滤，先看整体免费榜的位置与移动方向；「读数」列是玩法层的快速提示。</p>
-    {chart_table(model['free'], 'free')}
-  </section>
-
-  <section id="moves">
-    <div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">榜单动态</h2></div>
-    <p class="sec-note">只保留经过前后快照核验的变化，避免把未核验波动写成结论。</p>
-    <div class="signals">
-      <article class="sig">
-        <div class="sig__head">
-          <div class="sig__n" style="color:var(--up)">{len(model['risers'])}</div>
-          <div><div class="sig__t">上升榜（≥6 位）</div><div class="sig__d">同榜对比，按上升幅度排序</div></div>
-        </div>
-        {move_list(model['risers'][:5], empty_prev)}
-        {moves_extra}
-      </article>
-      <article class="sig">
-        <div class="sig__head">
-          <div class="sig__n" style="color:var(--accent)">{len(model['fresh'])}</div>
-          <div><div class="sig__t">新游上榜（30 天内）</div><div class="sig__d">发行日期距快照 ≤30 天</div></div>
-        </div>
-        {move_list(model['fresh'][:5], '暂无新游上榜。', with_days=True)}
-        {fresh_extra}
-      </article>
-    </div>
-  </section>
-
-  <section id="genres">
-    <div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">玩法拆分</h2></div>
-    <p class="sec-note">按品类拆开看免费与收入两侧，同一产品在不同榜的位置差异本身就是信息。</p>
-    <div style="display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start;margin-bottom:18px">
-      <div class="method" style="padding:16px 18px">
-        <h3 style="margin-bottom:10px">免费榜 Top 50 玩法分布</h3>
-        {playstyle_bars}
-      </div>
-      <div class="method" style="padding:16px 18px">
-        <h3 style="margin-bottom:6px">怎么读这张表</h3>
-        <p>玩法标签由产品名关键词归类，用于快速扫面；判断产品力仍要回到首局体验、关卡产能与商业化设计。</p>
-      </div>
-    </div>
-    {boards_section(model)}
-  </section>
-
-  <section id="grossing">
-    <div class="sec-head">
-      <span class="sec-num">06</span><h2 class="sec-title">游戏收入榜 Top 50</h2>
-      <div class="sec-tools"><span class="pill">iOS · 美国区</span></div>
-    </div>
-    <p class="sec-note">收入榜看长期承接：题材包装、活动排期、礼包与赛季节奏。</p>
-    {chart_table(model['grossing'], 'grossing')}
-  </section>
-
-  <section id="publishers">
-    <div class="sec-head"><span class="sec-num">07</span><h2 class="sec-title">厂商视角</h2></div>
-    <p class="sec-note">按免费榜与收入榜前 50 合并统计，看在榜产品数与最佳排名。</p>
-    {publishers_table(model)}
-  </section>
-
-  <section id="method">
-    <div class="sec-head"><span class="sec-num">08</span><h2 class="sec-title">来源口径</h2></div>
-    {method_block(model)}
-  </section>
-
-  <div class="footer">
-    <span>生成于 {esc(model['fetched_at_local'])} · {esc(SITE_TITLE)}</span>
-    <a href="#top" class="toTop">回到顶部 ↑</a>
-  </div>
+{plates}
 </main>
 <script>{JS}</script>
 </body>
@@ -639,7 +720,14 @@ def build_one(data_dir: Path, out_dir: Path, day: str) -> dict:
     snapshot = analysis.load_snapshot(snap_path)
     prev_path = analysis.find_previous(data_dir, day)
     prev = analysis.load_snapshot(prev_path) if prev_path else None
-    model = analysis.build_model(snapshot, prev)
+
+    models: dict[str, dict] = {}
+    for platform in ("android", "ios"):
+        if not analysis.platform_charts(snapshot, platform):
+            continue
+        models[platform] = analysis.build_model(snapshot, prev, platform=platform)
+    if not models:  # snapshot without any chart data: still render the shell
+        models["ios"] = analysis.build_model(snapshot, prev, platform="ios")
 
     arch_dir = out_dir / "archive"
     days = sorted([p.stem for p in data_dir.glob("*.json")])
@@ -651,16 +739,16 @@ def build_one(data_dir: Path, out_dir: Path, day: str) -> dict:
         if i < len(days) - 1:
             next_link = f"{days[i+1]}.html"
 
-    doc = page(model, is_archive=True, prev_link=prev_link, next_link=next_link)
+    doc = page(models, is_archive=True, prev_link=prev_link, next_link=next_link)
     arch_dir.mkdir(parents=True, exist_ok=True)
     (arch_dir / f"{day}.html").write_text(doc, encoding="utf-8")
 
     latest = days[-1]
     if day == latest:
         (out_dir / "index.html").write_text(
-            page(model, is_archive=False, prev_link=prev_link, next_link=None), encoding="utf-8"
+            page(models, is_archive=False, prev_link=prev_link, next_link=None), encoding="utf-8"
         )
-    return {"day": day, "rows": len(model["free"]), "latest": day == latest}
+    return {"day": day, "rows": len(models["ios"]["free"]), "latest": day == latest}
 
 
 def main() -> int:

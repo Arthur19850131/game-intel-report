@@ -48,6 +48,24 @@ p{margin:0}
 .nav a{padding:5px 10px;border-radius:8px;font-size:12.5px;color:var(--muted);white-space:nowrap;
   border:1px solid transparent;transition:.15s}
 .nav a:hover{background:var(--surface-2);color:var(--ink);border-color:var(--line)}
+.nav[hidden]{display:none}
+
+/* ---------- platform switch ---------- */
+.platbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:0 0 8px}
+.seg--plat{padding:3px;border-radius:11px;gap:3px}
+.seg--plat button{padding:6px 15px;font-size:13px;font-weight:650;border-radius:8px;
+  display:inline-flex;align-items:center;gap:6px}
+.seg--plat button[aria-selected="true"]{background:var(--brand);color:#fff}
+.seg--plat button[aria-selected="true"]::before{content:"";width:6px;height:6px;border-radius:50%;
+  background:#8fd6a8;box-shadow:0 0 0 2px rgba(143,214,168,.28)}
+.seg--plat button[aria-selected="false"]{color:var(--muted)}
+.platbar__hint{font-size:11.5px;color:var(--faint)}
+.plate[hidden]{display:none}
+
+/* ---------- notices ---------- */
+.notice{border:1px solid;border-radius:10px;padding:10px 14px;font-size:12.5px;margin:18px 0 0}
+.notice--warn{background:#fffaeb;border-color:#f0dfa8;color:#7a5b00}
+.notice--bad{background:var(--up-soft);border-color:#f2c4c4;color:#8a1f1f}
 
 /* ---------- hero ---------- */
 .hero{padding:34px 0 8px}
@@ -76,7 +94,7 @@ h1.hero__title{font-size:clamp(26px,3.1vw,38px);letter-spacing:-.022em;margin-bo
 .kpi__hint{font-size:11.5px;color:var(--muted)}
 
 /* ---------- sections ---------- */
-section{padding:34px 0 6px;scroll-margin-top:96px}
+section{padding:34px 0 6px;scroll-margin-top:132px}
 .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
 .sec-num{font:700 11px/1 var(--mono);color:var(--accent);letter-spacing:.1em;padding-top:5px}
 .sec-title{font-size:20px;letter-spacing:-.015em}
@@ -249,6 +267,47 @@ JS = r"""
 (function () {
   "use strict";
 
+  // ---- platform switch --------------------------------------------------
+  var platButtons = Array.prototype.slice.call(
+    document.querySelectorAll("[data-plat-switch] button"));
+  var plates = Array.prototype.slice.call(document.querySelectorAll("[data-plate]"));
+  var navs = Array.prototype.slice.call(document.querySelectorAll("[data-nav]"));
+  var STORE_KEY = "gi-platform";
+
+  function activatePlatform(name, scroll) {
+    if (!name) return;
+    var known = plates.some(function (p) { return p.getAttribute("data-plate") === name; });
+    if (!known) return;
+    plates.forEach(function (p) {
+      p.hidden = p.getAttribute("data-plate") !== name;
+    });
+    navs.forEach(function (n) {
+      n.hidden = n.getAttribute("data-nav") !== name;
+    });
+    platButtons.forEach(function (b) {
+      b.setAttribute("aria-selected",
+        b.getAttribute("data-plat") === name ? "true" : "false");
+    });
+    try { localStorage.setItem(STORE_KEY, name); } catch (err) {}
+    if (scroll) window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  platButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      activatePlatform(btn.getAttribute("data-plat"), true);
+    });
+  });
+
+  (function initialPlatform() {
+    var hash = location.hash.replace(/^#/, "");
+    var fromHash = /^(android|ios)-/.test(hash) ? hash.split("-")[0] : "";
+    var stored = "";
+    try { stored = localStorage.getItem(STORE_KEY) || ""; } catch (err) {}
+    // Precedence: deep link > last choice > server default (Google Play).
+    var wanted = fromHash || stored;
+    if (wanted) activatePlatform(wanted, false);
+  })();
+
   // ---- board tabs -------------------------------------------------------
   document.querySelectorAll("[data-tabs]").forEach(function (group) {
     var tabs = group.querySelectorAll(".tab[role=tab]");
@@ -312,10 +371,11 @@ JS = r"""
     });
   });
 
-  // ---- keyboard: "/" focuses search ------------------------------------
+  // ---- keyboard: "/" focuses the visible search ------------------------
   document.addEventListener("keydown", function (e) {
     if (e.key === "/" && document.activeElement.tagName !== "INPUT") {
-      var i = document.querySelector("input[data-filter]");
+      var i = document.querySelector(".plate:not([hidden]) input[data-filter]")
+        || document.querySelector("input[data-filter]");
       if (i) { e.preventDefault(); i.focus(); }
     }
   });

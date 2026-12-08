@@ -3,3 +3,10 @@ __pycache__/
 .selfcheck-tmp/
 .DS_Store
 Thumbs.db
+
+# local scratch (deploy helpers, probes, screenshots)
+.tmp/
+.ref/
+.vendor/
+.deploy/
+screenshots/

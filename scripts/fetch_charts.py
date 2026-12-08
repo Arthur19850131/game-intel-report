@@ -1,16 +1,24 @@
 #!/usr/bin/env python3
-"""Collect a daily App Store chart snapshot into data/YYYY-MM-DD.json.
+"""Collect a daily chart snapshot into data/YYYY-MM-DD.json - iOS and Google Play.
 
-Data source: Apple's public Marketing Tools RSS feeds (no key required).
+iOS: Apple's public Marketing Tools RSS feeds (no key required).
   https://itunes.apple.com/<country>/rss/topfreeapplications/limit=100/genre=<id>/json
   https://itunes.apple.com/<country>/rss/topgrossingapplications/limit=100/genre=<id>/json
 
-Google Play is optional. Google's chart pages are blocked in some networks
-(notably mainland China). When the probe fails the snapshot records
-google_play.status = "unavailable" and the report simply omits those boards.
+Google Play: Play's own chart endpoint (see scripts/play_api.py). Play's web
+charts are client-rendered, so we call the same batchexecute RPC the store page
+uses. No key, no third-party mirror.
+
+Both platforms land in one snapshot:
+    "charts"  -> iOS  (unchanged shape, so older snapshots keep working)
+    "play"    -> Google Play {status, source, charts, errors}
+
+Google Play is best-effort: if the endpoint is unreachable the snapshot records
+play.status = "unavailable" and the report renders that platform's plates with
+an explicit notice instead of failing the build.
 
 Usage:
-    python scripts/fetch_charts.py                 # US, all configured charts
+    python scripts/fetch_charts.py                 # US, both platforms
     python scripts/fetch_charts.py --country jp --date 2026-12-08
     python scripts/fetch_charts.py --no-google-play
 """
@@ -26,6 +34,10 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import play_api  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -88,6 +100,27 @@ CHARTS = {
     "free_board": ("topfreeapplications", "board", 50),
     "free_card": ("topfreeapplications", "card", 50),
 }
+
+# Same board keys as iOS so the renderer treats both platforms identically.
+# chart_key -> (play collection, play category key, limit)
+PLAY_CHARTS = {
+    "free_games": ("topselling_free", "games", 100),
+    "grossing_games": ("topgrossing", "games", 100),
+    "free_puzzle": ("topselling_free", "puzzle", 50),
+    "grossing_puzzle": ("topgrossing", "puzzle", 50),
+    "free_strategy": ("topselling_free", "strategy", 50),
+    "grossing_strategy": ("topgrossing", "strategy", 50),
+    "free_rpg": ("topselling_free", "role_playing", 50),
+    "grossing_rpg": ("topgrossing", "role_playing", 50),
+    "free_casual": ("topselling_free", "casual", 50),
+    "grossing_casual": ("topgrossing", "casual", 50),
+    "free_simulation": ("topselling_free", "simulation", 50),
+    "grossing_simulation": ("topgrossing", "simulation", 50),
+    "free_board": ("topselling_free", "board", 50),
+    "free_card": ("topselling_free", "card", 50),
+}
+
+PLAY_SOURCE = "Google Play 官方榜单接口（batchexecute / rpcid=vyAe2）"
 
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -177,18 +210,43 @@ def fetch_chart(country: str, feed: str, genre_id: int, limit: int) -> list[dict
     return [normalize(e, i + 1) for i, e in enumerate(entries)]
 
 
-def probe_google_play(country: str) -> dict:
-    """Best-effort reachability probe for Google Play's public chart page."""
-    url = f"https://play.google.com/store/apps/category/GAME?hl=en&gl={country.upper()}"
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=12) as resp:
-            body = resp.read(4000).decode("utf-8", "replace")
-        if "play.google.com" in body or "<html" in body.lower():
-            return {"status": "reachable", "note": "Google Play 页面可访问"}
-    except Exception as exc:  # noqa: BLE001
-        return {"status": "unavailable", "note": f"{type(exc).__name__}: {str(exc)[:120]}"}
-    return {"status": "unavailable", "note": "未取得有效内容"}
+def fetch_play_charts(country: str) -> dict:
+    """Collect every configured Google Play chart. Never raises: partial data is kept."""
+    charts: dict[str, list[dict]] = {}
+    errors: list[str] = []
+    for key, (collection, gkey, limit) in PLAY_CHARTS.items():
+        category = play_api.CATEGORIES[gkey]
+        try:
+            rows = play_api.fetch_chart(
+                collection, category, num=limit,
+                country=country.lower(), retries=2,
+            )
+            charts[key] = rows
+            log(f"  ok   play/{key:<15} {len(rows):>3} rows")
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"play/{key}: {exc}")
+            log(f"  fail play/{key:<15} {exc}")
+        time.sleep(0.4)
+
+    if not charts:
+        status = "unavailable"
+    elif errors:
+        status = "partial"
+    else:
+        status = "ok"
+    note = {
+        "ok": "Google Play 榜单全部抓取成功",
+        "partial": f"{len(errors)} 张 Play 榜单抓取失败，其余正常",
+        "unavailable": "Google Play 接口本次不可达，页面仅显示 iOS 数据",
+    }[status]
+    return {
+        "status": status,
+        "note": note,
+        "source": PLAY_SOURCE,
+        "country": country,
+        "charts": charts,
+        "errors": errors,
+    }
 
 
 def main() -> int:
@@ -219,21 +277,22 @@ def main() -> int:
         log("No chart data collected - aborting.")
         return 1
 
-    gp = {"status": "skipped", "note": "已跳过"}
+    gp = {"status": "skipped", "note": "已跳过", "source": PLAY_SOURCE, "charts": {}, "errors": []}
     if not args.no_google_play:
-        gp = probe_google_play(args.country)
+        log("Google Play:")
+        gp = fetch_play_charts(args.country)
         log(f"  google-play: {gp['status']} ({gp['note']})")
 
     snapshot = {
         "date": day,
         "country": args.country,
-        "platform": "ios",
+        "platform": "ios+android",
         "source": "Apple App Store RSS (itunes.apple.com)",
         "fetched_at": now.isoformat(timespec="seconds"),
         "fetched_at_local": now.strftime("%Y/%m/%d %H:%M"),
         "genre_labels": GENRE_LABELS_CN,
         "charts": charts,
-        "google_play": gp,
+        "play": gp,
         "errors": errors,
     }
 
@@ -243,7 +302,8 @@ def main() -> int:
     os.replace(tmp, target)
 
     log(f"\nSaved {target.relative_to(ROOT) if target.is_relative_to(ROOT) else target}")
-    log(f"Charts: {len(charts)}  rows: {sum(len(v) for v in charts.values())}")
+    log(f"iOS charts: {len(charts)}  rows: {sum(len(v) for v in charts.values())}")
+    log(f"Play charts: {len(gp.get('charts') or {})}  rows: {sum(len(v) for v in (gp.get('charts') or {}).values())}")
     if errors:
         log(f"Warnings: {len(errors)}")
     return 0
