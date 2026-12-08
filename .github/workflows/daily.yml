@@ -1,0 +1,42 @@
+name: daily-report
+
+on:
+  schedule:
+    # 23:30 UTC = 07:30 Asia/Shanghai, before the working day starts
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-report
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect chart snapshot
+        run: python scripts/fetch_charts.py
+
+      - name: Render report and archive
+        run: python scripts/build_report.py --all
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data archive index.html
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "chore(report): $(date -u +%F) snapshot"
+            git push
+          fi
