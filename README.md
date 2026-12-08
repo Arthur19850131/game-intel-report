@@ -66,39 +66,50 @@ game-intel-report/
 
 首次运行只有一份快照，页面上变化列显示「基线」，属于正常现象——第二天再抓一次，新进 Top30、上升 ≥6 位、排名涨跌都会自动出现。想立刻验证这条链路，跑 `python scripts/selfcheck.py`。
 
-## 发布到 GitHub Pages（每天自动更新）
+## 线上地址（已部署）
 
-仓库已初始化并提交好，只差推到你的 GitHub。共 5 步，约 3 分钟。
+| 用途 | 地址 |
+| --- | --- |
+| 日报首页 | https://arthur19850131.github.io/game-intel-report/ |
+| 存档索引 | https://arthur19850131.github.io/game-intel-report/archive/ |
+| 某天存档 | https://arthur19850131.github.io/game-intel-report/archive/2026-12-08.html |
+| 源码仓库 | https://github.com/Arthur19850131/game-intel-report |
 
-**1. 在 GitHub 新建仓库**
-打开 https://github.com/new ，仓库名建议 `game-intel-report`，可见性选 **Public**（免费版 Pages 只支持公开仓库），**不要**勾选 "Add a README / .gitignore / license"（避免和本地冲突）。建好后复制仓库地址。
+当前托管方式：**GitHub Pages（分支发布）**，源为 `main` 分支根目录，已开启 HTTPS 强制跳转。根目录的 `.nojekyll` 让 Pages 跳过 Jekyll 处理，原样发布静态文件。
 
-**2. 推送本地代码**
+每天 UTC 23:30（北京时间 07:30）由 `daily-report` 工作流自动执行：抓快照 → 重建页面 → 提交 → Pages 自动重新部署。无需人工干预。
+
+### 首次上线记录（2026-12-08）
+
+- 仓库由 API 创建（公开），`main` 分支推送完成
+- Pages 通过 API 开启，Actions 默认工作流权限设为 Read and write
+- 手动触发 `daily-report` 端到端验证：抓取 → 渲染 → 提交全部成功，机器人提交 `chore(report): 2026-12-08 snapshot`
+- 线上校验：首页 / 存档索引 / 当天存档均返回 200，标题与榜单表格正常
+
+### 换机器或重新部署
 
 ```powershell
-cd game-intel-report
-.\push.ps1 -RepoUrl https://github.com/<你的用户名>/game-intel-report.git
+# 已有仓库时，只需改 remote 后推
+git remote set-url origin https://github.com/Arthur19850131/game-intel-report.git
+git push origin main
+
+# 全新仓库
+.\push.ps1 -RepoUrl https://github.com/<你的用户名>/<仓库名>.git
 ```
 
-**3. 打开 Pages**
-仓库 → Settings → Pages → Source 选 `Deploy from a branch` → Branch 选 `main`、目录 `/ (root)` → Save。
-一两分钟后地址生效：`https://<你的用户名>.github.io/game-intel-report/`
+推完之后还要确认两件事，否则自动更新会失效：
 
-**4. 给 Actions 写权限（这一步最容易漏）**
-仓库 → Settings → Actions → General → 页面底部 Workflow permissions → 选 **Read and write permissions** → Save。
-不设的话，定时任务能抓取、能渲染，但**推不回去**，第二天算不了排名变化。
+1. Settings → Pages → Source = `Deploy from a branch`，Branch = `main`，目录 `/ (root)`
+2. Settings → Actions → General → Workflow permissions = **Read and write permissions**
 
-**5. 手动跑一次验证**
-仓库 → Actions → 左侧 `daily-report` → Run workflow。
-跑完看提交记录里有没有新 commit，再打开 Pages 地址确认是当天日期。
-
-之后每天 UTC 23:30（北京时间 07:30）自动执行：抓快照 → 重建页面 → 提交 → Pages 自动重新部署。你只管打开链接。
+第 2 步最容易漏：不设的话定时任务能抓取、能渲染，但**推不回去**，第二天算不了排名变化。
 
 ### 已知限制
 
 - **仓库会慢慢变大**：每天新增约 0.4 MB 的 `data/*.json` 快照。一年约 150 MB。介意的话，定期删掉几年前的 `data/` 和 `archive/` 旧文件即可（删掉后那些日期的「排名变化」会变成基线）。
 - **时区**：报告日期按北京时间（Asia/Shanghai）取，cron 按 UTC 写，改时间请同时换算。
 - **免费额度**：公开仓库的 Actions 不计费；每天一次跑约 1 分钟。
+- **仓库公开**：免费版 Pages 需要公开仓库，因此 `data/` 历史快照与页面源码均可被公开访问。只放榜单数据，不含隐私内容。
 
 ## 定制
 
