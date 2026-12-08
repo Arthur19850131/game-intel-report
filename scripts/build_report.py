@@ -327,8 +327,8 @@ def method_block(model: dict) -> str:
             "skipped": "本次未采集 Google Play 数据。",
         }.get(model.get("play_status", "skipped"), "")
         extra = f"""
-          <li><b>Google Play 口径：</b>榜单直接取自 Play 商店自身的榜单接口，排序与 Play Store 的 Top Charts 一致；接口单榜返回 100 名，页面展示前 50。</li>
-          <li><b>发行日期：</b>该接口不返回发行日期，因此 Play 视图不提供「30 天内新游」，改用「收入榜 Top 10」卡片；排名变化、新进 Top30、上升幅度均照常计算。</li>
+          <li><b>Google Play 口径：</b>榜单直接取自 Play 商店自身的榜单接口，排序与 Play Store 的 Top Charts 一致；免费/收入总榜各返回 100 名，页面展示前 50。</li>
+          <li><b>新游口径：</b>该接口不返回发行日期，因此「最近上架」改用 Play 官方的新上线榜（New releases）；它与 iOS 的「发行 30 天内且已上榜」相关但不等价，其余指标（新进 Top30、上升幅度、双榜、玩法、厂商）照常计算。</li>
           <li><b>采集状态：</b>{esc(play_note)}</li>"""
     else:
         extra = """
@@ -390,17 +390,29 @@ def plate(model: dict, prefix: str, *, is_archive: bool, prev_link: str | None,
             return ("kpi--down", "收入榜第 1", esc(top_gross["name"]), esc(top_gross["publisher"]), True)
         return ("kpi--down", "收入榜第 1", "—", "无数据", False)
 
+    # "What just shipped" block: iOS has real release dates, Play uses its own
+    # New-releases chart because the Play chart API has no release date field.
+    if model["supports_release"]:
+        release_rows = model["fresh"]
+        release_title = "30 天内新游"
+        release_hint = "发行 30 天内已上榜"
+        release_desc = "商店发行日期距今 30 天内且已上榜"
+        release_empty = "暂无新游上榜。"
+    else:
+        release_rows = model["new_releases"]
+        release_title = "Play 新上线"
+        release_hint = "官方新上线榜（最近上架）"
+        release_desc = "Play 官方新上线榜，最近上架的游戏"
+        release_empty = "本次未取到新上线榜。"
+
     if model["has_prev"]:
         kpis = [
             ("kpi--accent", "免费榜第 1", esc(top_free["name"]) if top_free else "—",
              esc(top_free["publisher"]) if top_free else "无数据", True),
             ("kpi--up", "新进 Top30", str(len(model["new_top"])), "较上一快照跃入前 30", False),
             ("kpi--new", "上升 ≥6 位", str(len(model["risers"])), "同榜排名显著上行", False),
+            ("kpi--down", release_title, str(len(release_rows)), release_hint, False),
         ]
-        if model["supports_release"]:
-            kpis.append(("kpi--down", "30 天内新游", str(len(model["fresh"])), "发行 30 天内已上榜", False))
-        else:
-            kpis.append(top_gross_kpi())
     else:
         kpis = [
             ("kpi--accent", "免费榜第 1", esc(top_free["name"]) if top_free else "—",
@@ -416,14 +428,8 @@ def plate(model: dict, prefix: str, *, is_archive: bool, prev_link: str | None,
         for cls, lbl, val, hint, big in kpis
     )
 
-    if model["platform"] == "ios":
-        third_card = signal_card(pid("sig-fresh"), len(model["fresh"]), "30 天内新游",
-                                 "商店发行日期距今 30 天内且已上榜", model["fresh"], "accent",
-                                 "暂无新游上榜。")
-    else:
-        top10 = model["grossing"][:10]
-        third_card = signal_card(pid("sig-gross"), len(top10), "收入榜 Top 10",
-                                 "Play 收入榜前 10，看长期承接", top10, "accent", "暂无收入榜数据。")
+    third_card = signal_card(pid("sig-release"), len(release_rows), release_title,
+                             release_desc, release_rows, "accent", release_empty)
 
     signals = "".join([
         signal_card(pid("sig-new"), len(model["new_top"]), "新进 Top30",
@@ -450,21 +456,27 @@ def plate(model: dict, prefix: str, *, is_archive: bool, prev_link: str | None,
                        f'data-more="展开其余 {len(model["risers"]) - 5} 款" '
                        f'data-less="收起">展开其余 {len(model["risers"]) - 5} 款</button></div>')
 
-    fresh_extra = ""
-    if len(model["fresh"]) > 5:
+    release_extra = ""
+    if len(release_rows) > 5:
+        def release_sub(row: dict) -> str:
+            if model["supports_release"]:
+                return (f'{esc(row["publisher"])} · 发行 {esc(row["release_date"])} · '
+                        f'{row["release_days"]} 天')
+            return esc(row["publisher"])
+
         extra = "".join(
             f'<li><span class="sig__idx">{i:02d}</span>{icon(r, 34, "")}<div style="min-width:0">'
             f'<div class="sig__name">{esc(r["name"])}</div>'
-            f'<div class="sig__pub">{esc(r["publisher"])} · 发行 {esc(r["release_date"])} · {r["release_days"]} 天</div>'
+            f'<div class="sig__pub">{release_sub(r)}</div>'
             f'</div>{chip(r)}</li>'
-            for i, r in enumerate(model["fresh"][5:12], 6)
+            for i, r in enumerate(release_rows[5:12], 6)
         )
-        more_id = pid("more-fresh")
-        fresh_extra = (f'<div id="{more_id}" hidden><ul>{extra}</ul></div>'
-                       f'<div style="padding:10px 16px;border-top:1px solid var(--line)">'
-                       f'<button class="tab" data-expand="#{more_id}" '
-                       f'data-more="展开其余 {len(model["fresh"]) - 5} 款" '
-                       f'data-less="收起">展开其余 {len(model["fresh"]) - 5} 款</button></div>')
+        more_id = pid("more-release")
+        release_extra = (f'<div id="{more_id}" hidden><ul>{extra}</ul></div>'
+                         f'<div style="padding:10px 16px;border-top:1px solid var(--line)">'
+                         f'<button class="tab" data-expand="#{more_id}" '
+                         f'data-more="展开其余 {len(release_rows) - 5} 款" '
+                         f'data-less="收起">展开其余 {len(release_rows) - 5} 款</button></div>')
 
     playstyle_bars = "".join(
         f'<div class="psbar">'
@@ -542,11 +554,11 @@ def plate(model: dict, prefix: str, *, is_archive: bool, prev_link: str | None,
       </article>
       <article class="sig">
         <div class="sig__head">
-          <div class="sig__n" style="color:var(--accent)">{len(model['fresh']) if model['supports_release'] else len(model['grossing'][:10])}</div>
-          <div><div class="sig__t">{'新游上榜（30 天内）' if model['supports_release'] else '收入榜前 10'}</div>
-          <div class="sig__d">{'发行日期距快照 ≤30 天' if model['supports_release'] else 'Play 收入榜当前前 10 名'}</div></div>
+          <div class="sig__n" style="color:var(--accent)">{len(release_rows)}</div>
+          <div><div class="sig__t">{esc(release_title)}</div><div class="sig__d">{esc(release_desc)}</div></div>
         </div>
-        {(move_list(model['fresh'][:5], '暂无新游上榜。', with_days=True) + fresh_extra) if model['supports_release'] else move_list(model['grossing'][:5], '暂无收入榜数据。')}
+        {move_list(release_rows[:5], release_empty, with_days=model['supports_release'])}
+        {release_extra}
       </article>
     </div>
   </section>

@@ -62,9 +62,9 @@ game-intel-report/
 | --- | --- |
 | iOS 数据源 | Apple App Store 官方 RSS（`itunes.apple.com/.../rss/topfreeapplications\|topgrossingapplications`），公开、免密钥 |
 | Google Play 数据源 | Play 商店自身的榜单接口（`play.google.com/_/PlayStoreUi/data/batchexecute`，rpcid `vyAe2`），免密钥；Play 网页榜单是客户端渲染的，这个接口就是页面自己用的那一个，排序与 Play Store 的 Top Charts 一致 |
-| 覆盖榜单 | 两平台各 14 张：游戏免费/收入总榜（各 100 名，页面展示前 50）+ 益智、策略、RPG、休闲、模拟、棋牌、卡牌各 50 |
+| 覆盖榜单 | iOS 14 张：游戏免费/收入总榜（各 100 名，页面展示前 50）+ 益智、策略、RPG、休闲、模拟、棋牌、卡牌各 50；Google Play 15 张：同上 14 张 + 官方**新上线榜** 50 |
 | 排名变化 | 与 `data/` 中最近一个历史快照**同平台同榜**对比；首日无对照时标注「基线」 |
-| 新游 | 仅 iOS：商店发行日期距快照 ≤30 天且已上榜。Play 榜单接口不返回发行日期，因此 Play 视图改用「收入榜 Top 10」卡片 |
+| 新游 | iOS：商店发行日期距快照 ≤30 天且已上榜。Google Play：榜单接口不返回发行日期，改用 Play 官方**新上线榜**（New releases，最近上架），语义相关但不完全等价 |
 | 玩法族群 | 按产品名关键词 + 已知产品映射归类，仅用于快速扫描，不等同官方分类 |
 | 降级策略 | 任一平台抓取失败都不会中断构建：iOS 失败则整份跳过，Play 失败则列出提示并在页面顶部标注，iOS 视图不受影响 |
 
@@ -114,7 +114,8 @@ git push origin main
 - **时区**：报告日期按北京时间（Asia/Shanghai）取，cron 按 UTC 写，改时间请同时换算。
 - **免费额度**：公开仓库的 Actions 不计费；每天一次跑约 1–2 分钟（Play 14 张榜单串行抓取）。
 - **仓库公开**：免费版 Pages 需要公开仓库，因此 `data/` 历史快照与页面源码均可被公开访问。只放榜单数据，不含隐私内容。
-- **Play 无发行日期**：该接口不返回 release date，所以 Play 视图没有「30 天内新游」，用「收入榜 Top 10」替代；其余指标（新进、上升、双榜、玩法、厂商）与 iOS 一致。
+- **Play 无发行日期**：Play 榜单接口不返回 release date（应用详情页也改成二次加载），所以 Play 视图的「新游」用官方**新上线榜**替代「发行 30 天内」；其余指标（新进、上升、双榜、玩法、厂商）与 iOS 一致。
+- **加/减 Play 榜单**：`PLAY_CHARTS` 里多一行即多一张榜；新上线榜的 collection 是 `topselling_new_free`。
 - **接口非公开文档**：Play 用的是商店前端自己调用的接口，Google 若改协议，`play_api.py` 需要跟着更新；届时页面会自动降级为「Play 数据缺失 + 提示」，不会把整站搞挂。
 
 ## 定制

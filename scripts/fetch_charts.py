@@ -103,9 +103,12 @@ CHARTS = {
 
 # Same board keys as iOS so the renderer treats both platforms identically.
 # chart_key -> (play collection, play category key, limit)
+# "new_games" is Play's own New-releases chart: it is the closest official
+# signal to "which games just shipped", since the chart API has no release date.
 PLAY_CHARTS = {
     "free_games": ("topselling_free", "games", 100),
     "grossing_games": ("topgrossing", "games", 100),
+    "new_games": ("topselling_new_free", "games", 50),
     "free_puzzle": ("topselling_free", "puzzle", 50),
     "grossing_puzzle": ("topgrossing", "puzzle", 50),
     "free_strategy": ("topselling_free", "strategy", 50),

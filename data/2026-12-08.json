@@ -3,8 +3,8 @@
  "country": "us",
  "platform": "ios+android",
  "source": "Apple App Store RSS (itunes.apple.com)",
- "fetched_at": "2026-12-08T15:22:57+08:00",
- "fetched_at_local": "2026/12/08 15:22",
+ "fetched_at": "2026-12-08T15:45:13+08:00",
+ "fetched_at_local": "2026/12/08 15:45",
  "genre_labels": {
   "games": "游戏总榜",
   "action": "动作",
@@ -10486,7 +10486,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.263163
+     "score": 4.263183
     },
     {
      "rank": 3,
@@ -10500,7 +10500,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8543816
+     "score": 4.8540053
     },
     {
      "rank": 4,
@@ -10514,7 +10514,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.667708
+     "score": 4.6679163
     },
     {
      "rank": 5,
@@ -10556,7 +10556,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8305354
+     "score": 4.8305864
     },
     {
      "rank": 8,
@@ -10570,7 +10570,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.578324
+     "score": 4.581496
     },
     {
      "rank": 9,
@@ -10584,7 +10584,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.0855865
+     "score": 4.085743
     },
     {
      "rank": 10,
@@ -10626,7 +10626,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.409064
+     "score": 4.408911
     },
     {
      "rank": 13,
@@ -10654,7 +10654,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.476393
+     "score": 4.4762816
     },
     {
      "rank": 15,
@@ -10668,7 +10668,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.9336977
+     "score": 4.933876
     },
     {
      "rank": 16,
@@ -10766,7 +10766,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.64091
+     "score": 4.6408854
     },
     {
      "rank": 23,
@@ -10822,7 +10822,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.483493
+     "score": 4.48292
     },
     {
      "rank": 27,
@@ -10850,7 +10850,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5540257
+     "score": 4.553684
     },
     {
      "rank": 29,
@@ -10927,14 +10927,14 @@
      "id": "line.tangle.twist.away.puzzle",
      "name": "Line Tangle",
      "publisher": "BLANKZONET PTE. LTD.",
-     "icon": "https://play-lh.googleusercontent.com/ev4qfNoOz3xFHRxHqBfbuG0_Ri8EWnV9H2ZEKnmyW-QK-o_fmhjDOHENmxSPlx9yy-xjsAViTRDDf7xu8po28Po",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbg10_TVqn4_L1blhmlbtIGHeAURwW5TSywljHnFup-ltlioilUmTGMricgwFaeVc7wR8Pt0BpQclRu8qxouogEE-u8MkDN",
      "url": "https://play.google.com/store/apps/details?id=line.tangle.twist.away.puzzle",
      "genres": [
       "Games"
      ],
      "release_date": "",
      "price": "",
-     "score": 4.9318542
+     "score": 4.931746
     },
     {
      "rank": 35,
@@ -11004,7 +11004,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6744576
+     "score": 4.675541
     },
     {
      "rank": 40,
@@ -11018,7 +11018,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8477015
+     "score": 4.8482394
     },
     {
      "rank": 41,
@@ -11046,7 +11046,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8812294
+     "score": 4.88118
     },
     {
      "rank": 43,
@@ -11158,7 +11158,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5124474
+     "score": 4.512218
     },
     {
      "rank": 51,
@@ -11270,7 +11270,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.551148
+     "score": 4.551152
     },
     {
      "rank": 59,
@@ -11312,7 +11312,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3708134
+     "score": 4.3706827
     },
     {
      "rank": 62,
@@ -11326,7 +11326,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5559826
+     "score": 4.555988
     },
     {
      "rank": 63,
@@ -11354,7 +11354,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.630605
+     "score": 4.630588
     },
     {
      "rank": 65,
@@ -11466,7 +11466,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.897844
+     "score": 4.897735
     },
     {
      "rank": 73,
@@ -11480,7 +11480,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.289993
+     "score": 4.2901716
     },
     {
      "rank": 74,
@@ -11512,6 +11512,20 @@
     },
     {
      "rank": 76,
+     "id": "com.yg.mini.games",
+     "name": "Relax Mini Games",
+     "publisher": "SUPERIOR  STUDIO",
+     "icon": "https://play-lh.googleusercontent.com/svuPSiGNjjZAjMZolPgPTI2VBMWUxksxnE_2_if58hKp10IP9yBB8JyXXx-e_RXNfuGSUbIxy-gI-NOc3nGQJg",
+     "url": "https://play.google.com/store/apps/details?id=com.yg.mini.games",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.6997247
+    },
+    {
+     "rank": 77,
      "id": "com.tripledot.blockbash",
      "name": "Woodoku Blast",
      "publisher": "Tripledot Studios Limited",
@@ -11525,7 +11539,7 @@
      "score": 4.7671328
     },
     {
-     "rank": 77,
+     "rank": 78,
      "id": "com.nebula.tiles",
      "name": "Tap Tile!",
      "publisher": "Nebula  Studio",
@@ -11536,10 +11550,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.778063
+     "score": 4.7778797
     },
     {
-     "rank": 78,
+     "rank": 79,
      "id": "io.voodoo.holeio",
      "name": "Hole.io - Original Hole Game",
      "publisher": "VOODOO",
@@ -11550,10 +11564,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.2312315
+     "score": 3.2312908
     },
     {
-     "rank": 79,
+     "rank": 80,
      "id": "hidden.object.find.seek.search.mystery.puzzle.games.free",
      "name": "Hidden Object Games: Seek It",
      "publisher": "NimbleMind Network Inc.",
@@ -11564,10 +11578,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.913696
+     "score": 4.9137893
     },
     {
-     "rank": 80,
+     "rank": 81,
      "id": "com.brain.logic.joygame",
      "name": "Brain Puzzle 2: Logic Twist",
      "publisher": "JoyGame Studio",
@@ -11581,7 +11595,7 @@
      "score": 4.738686
     },
     {
-     "rank": 81,
+     "rank": 82,
      "id": "com.mahjong.master.solitaire.match.puzzle",
      "name": "Mahjong Master: Daily Match",
      "publisher": "Mindful Daily Puzzles",
@@ -11592,10 +11606,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.927172
+     "score": 4.926989
     },
     {
-     "rank": 82,
+     "rank": 83,
      "id": "com.u1.relax.minigame3",
      "name": "Mini Challenges: Calm Games",
      "publisher": "UltraPub",
@@ -11609,7 +11623,7 @@
      "score": 4.859813
     },
     {
-     "rank": 83,
+     "rank": 84,
      "id": "com.miniclip.eightballpool",
      "name": "8 Ball Pool",
      "publisher": "Miniclip.com",
@@ -11620,21 +11634,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7855134
-    },
-    {
-     "rank": 84,
-     "id": "com.yg.mini.games",
-     "name": "Relax Mini Games",
-     "publisher": "SUPERIOR  STUDIO",
-     "icon": "https://play-lh.googleusercontent.com/svuPSiGNjjZAjMZolPgPTI2VBMWUxksxnE_2_if58hKp10IP9yBB8JyXXx-e_RXNfuGSUbIxy-gI-NOc3nGQJg",
-     "url": "https://play.google.com/store/apps/details?id=com.yg.mini.games",
-     "genres": [
-      "Games"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.6997247
+     "score": 4.785531
     },
     {
      "rank": 85,
@@ -11662,7 +11662,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.862136
+     "score": 4.862403
     },
     {
      "rank": 87,
@@ -11690,7 +11690,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8905654
+     "score": 4.890603
     },
     {
      "rank": 89,
@@ -11732,7 +11732,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.72
+     "score": 4.7265625
     },
     {
      "rank": 92,
@@ -11746,7 +11746,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.2285714
+     "score": 4.261682
     },
     {
      "rank": 93,
@@ -11774,10 +11774,38 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.4583335
+     "score": 4.462185
     },
     {
      "rank": 95,
+     "id": "com.cassette.aquapark",
+     "name": "Aquapark.io",
+     "publisher": "VOODOO",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaTHt6Yq74-MCZulGMJjnxMwqjSGzqUzrWPMFZ-fl5YoOVAahVLEptbMNzZK_DHjwwNSqpD2Tp05zsYXaioiJuYTxTUclA",
+     "url": "https://play.google.com/store/apps/details?id=com.cassette.aquapark",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.239126
+    },
+    {
+     "rank": 96,
+     "id": "in.playsimple.wordtrip.association",
+     "name": "Word Connect Association",
+     "publisher": "PlaySimple Games",
+     "icon": "https://play-lh.googleusercontent.com/JPx3qLbl_3v_9fXu9xc50EbmdVw1qP5Y2TRENTkx4we8eOXJeCVVGTGiqX8CVUPEqiiIp-4_yt3_5L1rHbaWluI",
+     "url": "https://play.google.com/store/apps/details?id=in.playsimple.wordtrip.association",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.853971
+    },
+    {
+     "rank": 97,
      "id": "in.playsimple.crossword.go",
      "name": "Crossword Go!",
      "publisher": "PlaySimple Games",
@@ -11791,7 +11819,7 @@
      "score": 4.823656
     },
     {
-     "rank": 96,
+     "rank": 98,
      "id": "com.wilds.craft.mysticland.explore",
      "name": "Block Craft 3D: Realm Builder",
      "publisher": "Metagame.Ltd",
@@ -11805,7 +11833,7 @@
      "score": 3.5533981
     },
     {
-     "rank": 97,
+     "rank": 99,
      "id": "com.ecffri.arrows",
      "name": "Arrows – Puzzle Escape",
      "publisher": "Lessmore GmbH",
@@ -11819,7 +11847,7 @@
      "score": 4.7167754
     },
     {
-     "rank": 98,
+     "rank": 100,
      "id": "com.kkz.antistress.satisfying.relax.toys.games",
      "name": "Satisfying Toys : Calm Games",
      "publisher": "Koko Zone",
@@ -11831,34 +11859,6 @@
      "release_date": "",
      "price": "",
      "score": 4.7919073
-    },
-    {
-     "rank": 99,
-     "id": "com.studio27.MelonPlayground",
-     "name": "Melon Sandbox",
-     "publisher": "playducky.com",
-     "icon": "https://play-lh.googleusercontent.com/9KgS1cF6vWMF9Fl25S36bKr8zDh0ddkTOeN7WpBcQAE-pKfahG2DjUxbQ8sespNoe3KW3qbcaVD8H6DfNys6",
-     "url": "https://play.google.com/store/apps/details?id=com.studio27.MelonPlayground",
-     "genres": [
-      "Games"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.700131
-    },
-    {
-     "rank": 100,
-     "id": "com.easybrain.arrow.puzzle.game",
-     "name": "Arrow Puzzle: Tap Puzzle Games",
-     "publisher": "Easybrain",
-     "icon": "https://play-lh.googleusercontent.com/b--9J_VPY-VBj6ZAYDkXBZIni5JSi44_tFOeJ_HW3uVnxw1XNIkUvHF8qT9V6aLzyK_W4U5EAlDoofjjOfqWXQ",
-     "url": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle.game",
-     "genres": [
-      "Games"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.8455625
     }
    ],
    "grossing_games": [
@@ -11874,7 +11874,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.590139
+     "score": 4.590153
     },
     {
      "rank": 2,
@@ -11888,7 +11888,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.263163
+     "score": 4.2631893
     },
     {
      "rank": 3,
@@ -11916,7 +11916,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.408597
+     "score": 4.408889
     },
     {
      "rank": 5,
@@ -11930,7 +11930,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6361885
+     "score": 4.636186
     },
     {
      "rank": 6,
@@ -11958,7 +11958,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.74797
+     "score": 4.747973
     },
     {
      "rank": 8,
@@ -11986,7 +11986,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.817521
+     "score": 4.8175173
     },
     {
      "rank": 10,
@@ -12014,7 +12014,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.4456978
+     "score": 3.4457052
     },
     {
      "rank": 12,
@@ -12056,7 +12056,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6470184
+     "score": 4.6470056
     },
     {
      "rank": 15,
@@ -12140,7 +12140,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5297246
+     "score": 4.5298405
     },
     {
      "rank": 21,
@@ -12224,7 +12224,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.625474
+     "score": 4.6254697
     },
     {
      "rank": 27,
@@ -12266,7 +12266,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3584623
+     "score": 4.358473
     },
     {
      "rank": 30,
@@ -12280,7 +12280,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.704261
+     "score": 4.7042427
     },
     {
      "rank": 31,
@@ -12294,7 +12294,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.455259
+     "score": 4.455544
     },
     {
      "rank": 32,
@@ -12322,7 +12322,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6616015
+     "score": 4.661619
     },
     {
      "rank": 34,
@@ -12378,7 +12378,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7268453
+     "score": 4.7268534
     },
     {
      "rank": 38,
@@ -12434,7 +12434,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.834237
+     "score": 4.8342266
     },
     {
      "rank": 42,
@@ -12476,7 +12476,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6924467
+     "score": 4.6924577
     },
     {
      "rank": 45,
@@ -12574,7 +12574,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6935325
+     "score": 4.6972113
     },
     {
      "rank": 52,
@@ -12630,7 +12630,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.701695
+     "score": 4.7018213
     },
     {
      "rank": 56,
@@ -12644,7 +12644,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3491526
+     "score": 4.349167
     },
     {
      "rank": 57,
@@ -12672,7 +12672,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.667635
+     "score": 4.66762
     },
     {
      "rank": 59,
@@ -12728,7 +12728,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.749191
+     "score": 4.7497888
     },
     {
      "rank": 63,
@@ -12798,7 +12798,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3325386
+     "score": 4.33255
     },
     {
      "rank": 68,
@@ -12882,7 +12882,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6409354
+     "score": 4.6408854
     },
     {
      "rank": 74,
@@ -12896,7 +12896,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6113143
+     "score": 4.611289
     },
     {
      "rank": 75,
@@ -12924,7 +12924,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.577706
+     "score": 4.5783653
     },
     {
      "rank": 77,
@@ -12952,7 +12952,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.402727
+     "score": 4.4027243
     },
     {
      "rank": 79,
@@ -12966,7 +12966,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7365255
+     "score": 4.736598
     },
     {
      "rank": 80,
@@ -13022,7 +13022,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5701947
+     "score": 4.5701776
     },
     {
      "rank": 84,
@@ -13036,7 +13036,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3781695
+     "score": 4.378577
     },
     {
      "rank": 85,
@@ -13064,7 +13064,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 1.8159038
+     "score": 1.8158423
     },
     {
      "rank": 87,
@@ -13078,7 +13078,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.1973333
+     "score": 4.1974807
     },
     {
      "rank": 88,
@@ -13134,7 +13134,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8634615
+     "score": 4.8634987
     },
     {
      "rank": 92,
@@ -13260,7 +13260,709 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.750694
+     "score": 4.7507925
+    }
+   ],
+   "new_games": [
+    {
+     "rank": 1,
+     "id": "com.CircleGames.TidyRoom",
+     "name": "Tidy Room!",
+     "publisher": "Circle Games Teknoloji A.Ş.",
+     "icon": "https://play-lh.googleusercontent.com/M4aXiHtd0q_GWpqXwBhYwsY3KakFAtGP6Sd4Yu9NBmVhjWL9GZ4T4jG8cppqtPmtg8F8N1KQebQvIymfGbYzZg",
+     "url": "https://play.google.com/store/apps/details?id=com.CircleGames.TidyRoom",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.468432
+    },
+    {
+     "rank": 2,
+     "id": "com.fc.electronic.repair.shop.simulator",
+     "name": "Cozy Repair™",
+     "publisher": "FALCON GAMES",
+     "icon": "https://play-lh.googleusercontent.com/2gQvTkOPfCINt7Cd9z-HCehT5qjAmQMtMxrKamWuVg3Ls0hcZ2sg8yCf1V7Mz1uEM78XOHhVC85CELg4rpOiCA",
+     "url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.822472
+    },
+    {
+     "rank": 3,
+     "id": "com.HoYoverse.Planet",
+     "name": "Petit Planet",
+     "publisher": "COGNOSPHERE PTE. LTD.",
+     "icon": "https://play-lh.googleusercontent.com/9FI3Ynto6pCldvXRHps-U_IcrKaVUlUZ6H-OsLANOr7-pshvIeN6DdmgMMXyStbE3wQl5qE57EhVDiii9YseHQ",
+     "url": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 3.3901098
+    },
+    {
+     "rank": 4,
+     "id": "com.nebula.mahjonglite",
+     "name": "Mahjong Lite",
+     "publisher": "Nebula  Studio",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZdaPqWyAo7TFE5s5iLmYdzoy1AzQQRuTz8as5z8KFA-xxEiAnOZEFMwdfR0MYMQAgM0uqyVaS0TFHcppEv15nFvyZaxmUs",
+     "url": "https://play.google.com/store/apps/details?id=com.nebula.mahjonglite",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.638889
+    },
+    {
+     "rank": 5,
+     "id": "puzzle.yarn.sort.craze",
+     "name": "Yarn Sort Craze!",
+     "publisher": "Brave Labs",
+     "icon": "https://play-lh.googleusercontent.com/JbRTlZXakcfZFqT0dk6EbBs5O6HneROB_PbvIiXQrqtUY1CYiHAwBwjQpfw9i62xR9mOJal9li3QrPFQ9_Os5iQ",
+     "url": "https://play.google.com/store/apps/details?id=puzzle.yarn.sort.craze",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.5869565
+    },
+    {
+     "rank": 6,
+     "id": "find.tidy.house.sort.puzzle.game",
+     "name": "Tidy House: Find Objects",
+     "publisher": "Shycheese",
+     "icon": "https://play-lh.googleusercontent.com/WHoD2Ww9t52Ioot6KVn3W7EM21D-TrIS2P0G-Hj6NnXGIn1VLe_N_Rn517GfPxnlgaNqQ13niMzeq3jCoehSag",
+     "url": "https://play.google.com/store/apps/details?id=find.tidy.house.sort.puzzle.game",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.7265625
+    },
+    {
+     "rank": 7,
+     "id": "com.tencent.igfit",
+     "name": "PUBG MOBILE FLASH",
+     "publisher": "Level Infinite",
+     "icon": "https://play-lh.googleusercontent.com/4qaNVoTDU9SwTGFSOlENhnKWQ44dVmdu6N6cAgg6rgXkX0Em_4xqGbs0naQqhZz2HVsKUs1jABcWPC7ByBiGvA",
+     "url": "https://play.google.com/store/apps/details?id=com.tencent.igfit",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.507426
+    },
+    {
+     "rank": 8,
+     "id": "com.pixel.sorceryfighters",
+     "name": "Sorcery Fighters: Pixel Arena",
+     "publisher": "Classy Thenorn",
+     "icon": "https://play-lh.googleusercontent.com/svhdCCdknM22RDhnrLlBuYD_KOj6yCIwFwOmFS5oMM2TZtQ_8ktivbHR4Hl1K51Jq3ZQ4gXXC6VUoyrfr4Y7Yw",
+     "url": "https://play.google.com/store/apps/details?id=com.pixel.sorceryfighters",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 2.0769231
+    },
+    {
+     "rank": 9,
+     "id": "com.studioadept.holdthewall",
+     "name": "Hold The Wall: Zombie Siege",
+     "publisher": "studioadept.com",
+     "icon": "https://play-lh.googleusercontent.com/cFdzzoU8jbcIH3WC6zRBx8Gtv-8b3eO1SEvTAttwlZSZUylSKShmX_8CXjqWFEUMAmBRP8RDflDwroWtkHjE3w",
+     "url": "https://play.google.com/store/apps/details?id=com.studioadept.holdthewall",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.088608
+    },
+    {
+     "rank": 10,
+     "id": "com.bandainamcoent.heroacaur_us",
+     "name": "MY HERO ULTRA RUMBLE Mobile",
+     "publisher": "Bandai Namco Entertainment Inc.",
+     "icon": "https://play-lh.googleusercontent.com/mQpde6EIReFS0N5-q0OOG74oUUxouKIE4JpnRCmKdsy1tFj-SOl0mB1T4lexbLEDZEJgi9JzfHpvV-0eQ9LxypI",
+     "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_us",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.147059
+    },
+    {
+     "rank": 11,
+     "id": "com.Skorax.SheruBhaiGame",
+     "name": "Sheru Bhai Life Simulator Game",
+     "publisher": "Skorax",
+     "icon": "https://play-lh.googleusercontent.com/p9mgDDQEed-cnxxcW-MCpqF_bTNZjEcZkpFxMZ0-umKnV2jDKC-qtXeG9hIlGeTElmb_w5dpmuequBksCymrZPw",
+     "url": "https://play.google.com/store/apps/details?id=com.Skorax.SheruBhaiGame",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.41
+    },
+    {
+     "rank": 12,
+     "id": "com.lucky.wonder.f.android",
+     "name": "Lucky Wonder Slots",
+     "publisher": "Brave Technology Co. ,Limited",
+     "icon": "https://play-lh.googleusercontent.com/k5-QEcZ__9lqOoI5OXU8Ib5x_Pm_U4IDNjCPHB40_AtWssCY5Bb8Usx8_LtDuACpLQMb9mmtwCqXHM4eI3ICtKY",
+     "url": "https://play.google.com/store/apps/details?id=com.lucky.wonder.f.android",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.3333335
+    },
+    {
+     "rank": 13,
+     "id": "com.teddypush.lacearrow",
+     "name": "Teddy Push: Lace Arrow",
+     "publisher": "luisi",
+     "icon": "https://play-lh.googleusercontent.com/k4kyGEZD9uyMf--Lsc1c2W0jHrZk5Mx1W09PvShyQiacy_bKTDs6htlCsQFVeO3FtO5NwlaLlq7YLMNUnj2Gc6A",
+     "url": "https://play.google.com/store/apps/details?id=com.teddypush.lacearrow",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.3783784
+    },
+    {
+     "rank": 14,
+     "id": "com.rockydessert.cashierlife",
+     "name": "Cashier Life: Store Simulator",
+     "publisher": "Wuhan Sonow technology co ltd",
+     "icon": "https://play-lh.googleusercontent.com/jvx5E1ZJ0o8BItptZQHIsFUj80jSuKegw47VZDtzTmCqZtFCkJXVY9EtA-GiAtwQta5EpXtNfv0MSZSY_W4WBw",
+     "url": "https://play.google.com/store/apps/details?id=com.rockydessert.cashierlife",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.8316326
+    },
+    {
+     "rank": 15,
+     "id": "com.brain.teaser.tricky.story.annoying.prankster",
+     "name": "Brain Teaser 2 Nightmare Story",
+     "publisher": "Asyamnabil Studio",
+     "icon": "https://play-lh.googleusercontent.com/_X9GpttXhDWEljRuWUN_2S9ecIh7ccv6WHHo-wR3537PyLauUN5DdtG-0Ghi9ptg01Mith8Tc0s-0LXoqlACBw",
+     "url": "https://play.google.com/store/apps/details?id=com.brain.teaser.tricky.story.annoying.prankster",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.6666665
+    },
+    {
+     "rank": 16,
+     "id": "cc.bubble.glam",
+     "name": "Glam Drama: Match 3 Makeover",
+     "publisher": "Bubble Pop Puzzle Studio",
+     "icon": "https://play-lh.googleusercontent.com/NrczAftCGctUlRt2cBlh8wJYxMpCe2ju4EqQpluG5VTuuFCydOotgig4QSvS2ECh2Xhx7BGY8t0IrGbdpSb8fQ",
+     "url": "https://play.google.com/store/apps/details?id=cc.bubble.glam",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.735849
+    },
+    {
+     "rank": 17,
+     "id": "com.grind.drop.slicing.puzzle",
+     "name": "Grind Drop: Slicing Puzzle",
+     "publisher": "IEC Holding L.L.C-FZ",
+     "icon": "https://play-lh.googleusercontent.com/_pp5OkQwVkJ8VNJRzwAgqc3XEp3KIstDh0pyVGHoU7dWo2LNg4m3cOmnlBsySKrZRSqcNeG4ibTUkJ7eTVFNtA",
+     "url": "https://play.google.com/store/apps/details?id=com.grind.drop.slicing.puzzle",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.669725
+    },
+    {
+     "rank": 18,
+     "id": "com.swjp.neon.gp",
+     "name": "Jackpot Flare",
+     "publisher": "Bfamily Game CO, LTD",
+     "icon": "https://play-lh.googleusercontent.com/W5JGq0fzItDJX0McNr8v282kuOT754acKJuUfpocnIKRmgxYQHEpr5SFqT0X3wCDFbl64DO0hMMfk346BBR1DA",
+     "url": "https://play.google.com/store/apps/details?id=com.swjp.neon.gp",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": null
+    },
+    {
+     "rank": 19,
+     "id": "app.puzzleplay.ducks",
+     "name": "Find the Ducks",
+     "publisher": "PuzzlePlay",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbo47WiCTpZXGuaBYCcQX4jQcQFkOI-0jccl0YIxfUcc3u6UJjwhr0_erN8GYIzzDUqxDKpcIajnr_3J74WT14mXX9-Ow",
+     "url": "https://play.google.com/store/apps/details?id=app.puzzleplay.ducks",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 3.6818182
+    },
+    {
+     "rank": 20,
+     "id": "com.special.wolfwar.survivalgame",
+     "name": "Wolf War: Last Survival",
+     "publisher": "SPECIAL (HONG KONG) CO., LIMITED",
+     "icon": "https://play-lh.googleusercontent.com/ZZmfY-O0h94z5fP-b2h3rQNDPk2eycFsATD2TgQ8mBK-wlXYlDQ1Z9gxRg8SAAVyfHWUU-kEpPyAd6cuwmPFXLA",
+     "url": "https://play.google.com/store/apps/details?id=com.special.wolfwar.survivalgame",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.7213116
+    },
+    {
+     "rank": 21,
+     "id": "com.jc.mahjongpop",
+     "name": "Mahjong Pop",
+     "publisher": "JC Puzzle Games Studio",
+     "icon": "https://play-lh.googleusercontent.com/1uT5zAiSgxCE6C7VcW5I-bhsOsIjOkNfVjxC2MVn-zclC67zP82Iohol5ojPDwWW7nI6UqRITOyZLiQ84g4N-Q",
+     "url": "https://play.google.com/store/apps/details?id=com.jc.mahjongpop",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.839286
+    },
+    {
+     "rank": 22,
+     "id": "com.kiwigames.packthemess.find.sort",
+     "name": "Pack the Mess: Find & Sort",
+     "publisher": "LifeSim",
+     "icon": "https://play-lh.googleusercontent.com/eTp85rQFeXyZx3tnC2jn_UnU4R4yRUM9CoZwR3QHVpW2boqF72AggK-8hjAfMuImZzqlBulnRb1F3olryvyJLg",
+     "url": "https://play.google.com/store/apps/details?id=com.kiwigames.packthemess.find.sort",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.6764708
+    },
+    {
+     "rank": 23,
+     "id": "com.braingames.santapartyslots",
+     "name": "Santa Party Slots",
+     "publisher": "Mad Brain Games LTD",
+     "icon": "https://play-lh.googleusercontent.com/lz1CRf2a-wkqudxT85ctCNoA8b1KNsYONVLoU1ic12XreLCaSd2bRoDESw6oT847K33DuYrJnIk0dM2XJ3u50so",
+     "url": "https://play.google.com/store/apps/details?id=com.braingames.santapartyslots",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.071429
+    },
+    {
+     "rank": 24,
+     "id": "com.percent.aos.randomdice2",
+     "name": "Random Dice 2",
+     "publisher": "111%",
+     "icon": "https://play-lh.googleusercontent.com/tDu4SSslBXNMs_6YIaIieqWZqRo9ZKA1COJ-9SYsynQq04idDtP3fhv993r4Dhp05v2T3npcrTVJqvVfGMiTdw",
+     "url": "https://play.google.com/store/apps/details?id=com.percent.aos.randomdice2",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.009709
+    },
+    {
+     "rank": 25,
+     "id": "com.prw.pool",
+     "name": "Pool Rush Win",
+     "publisher": "Marilyn studio",
+     "icon": "https://play-lh.googleusercontent.com/MKEr7aZS4ob2BXsxMxDArJHpt9NNKhG3YkpP915zIBS8ksBwO1pN1Mooj7KJeb1lEpI2xK2rXhGvzwCuNoXpfg",
+     "url": "https://play.google.com/store/apps/details?id=com.prw.pool",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.6454544
+    },
+    {
+     "rank": 26,
+     "id": "com.wargame.lastking.gp",
+     "name": "Last Throne",
+     "publisher": "Tuyoo Games (HK) Limited",
+     "icon": "https://play-lh.googleusercontent.com/75cUtZzh6k3Z2OKmtNaHDuoajCi3SIb81Rx5UPezBTLnNYz_FsO8lazyTTmyeW_ugHiChzUyegjoME5ZKp1tU1U",
+     "url": "https://play.google.com/store/apps/details?id=com.wargame.lastking.gp",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.7285714
+    },
+    {
+     "rank": 27,
+     "id": "com.SekGames.WaterParkIdle",
+     "name": "Waterpark Idle",
+     "publisher": "Supercraft",
+     "icon": "https://play-lh.googleusercontent.com/AaG5i1g3pIK2nNMtk9e6UL_8gNvXX1bUQV7K1NPrW8K3DycE3Qd7SvfOJgJBORtfS6vCKmdsPPQQC7Lahgktyw",
+     "url": "https://play.google.com/store/apps/details?id=com.SekGames.WaterParkIdle",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.518182
+    },
+    {
+     "rank": 28,
+     "id": "com.game.messyroom.gp",
+     "name": "Messy Room: Match & Tidy",
+     "publisher": "STARREALM INTERACTIVE LIMITED",
+     "icon": "https://play-lh.googleusercontent.com/NJCnJP9Gu9LWsLu70nwmTfQ4ZKSMsPQhV3fSdUIscGUv1tuxqKGJF_XfrUyqBpJKK2J0HnAVC0pTbTB8EeQ-7Q",
+     "url": "https://play.google.com/store/apps/details?id=com.game.messyroom.gp",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.786325
+    },
+    {
+     "rank": 29,
+     "id": "com.bandai.digimonalysionw",
+     "name": "DIGIMON ALYSION",
+     "publisher": "BANDAI CO.,LTD.",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYSK0KjjX298RotC5rjXneyua9apFL1TXLp_867fg8TWpYYRSUZIRp1_IavR7luvnNGRYmKjSxuDvN1jjgbOrtRJtc4wqjM",
+     "url": "https://play.google.com/store/apps/details?id=com.bandai.digimonalysionw",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.607527
+    },
+    {
+     "rank": 30,
+     "id": "hidden.dreams.find.search",
+     "name": "Hidden Dreams: Find & Search",
+     "publisher": "Playful Bytes",
+     "icon": "https://play-lh.googleusercontent.com/ZvLV73cJEyaPW5qDDeAdcUFyG2koZrSjxIt73FKzI0l1eh7KdZVz3KY62cPThM8z6bQi7BO-b-h0tbQJMiEltWY",
+     "url": "https://play.google.com/store/apps/details?id=hidden.dreams.find.search",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.8536587
+    },
+    {
+     "rank": 31,
+     "id": "com.colorstreak.winreal",
+     "name": "Color Streak: Win Real Cash",
+     "publisher": "Gsoftcod",
+     "icon": "https://play-lh.googleusercontent.com/OxYLWx9k_XF-DEZLiCxpNp9teuAHhKDynmw9iVbEHROS6AYXu8pnE8D6rQmLgWiuKjZPPLIL4oWf3G9e7rNF_hc",
+     "url": "https://play.google.com/store/apps/details?id=com.colorstreak.winreal",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.528169
+    },
+    {
+     "rank": 32,
+     "id": "com.hp.fidget.clicker.finger3d.toy",
+     "name": "Clicker Maker: Charm DIY Game",
+     "publisher": "HIGAME LTD.",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYKUBFWc2asScrDwix6G1hkKxk14CReXBs1GRjmEN9M5pT7YL8uFVIc7FTV5OQUsslRiK9IjODS7xvpq8FOLSgsaZ_SFNI",
+     "url": "https://play.google.com/store/apps/details?id=com.hp.fidget.clicker.finger3d.toy",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.2916665
+    },
+    {
+     "rank": 33,
+     "id": "com.find.hidden.objects.puzzle.free.games",
+     "name": "Find Objects: Search & Spot",
+     "publisher": "Art Coloring Group",
+     "icon": "https://play-lh.googleusercontent.com/ppDW4tkW2bxAy3QhrjQw7ujjMp01AwDc8Xguhn365PvQBi7_XFNisuENDhBE8-nUyqm1MEqdgpJfk5L4SL7nzQ",
+     "url": "https://play.google.com/store/apps/details?id=com.find.hidden.objects.puzzle.free.games",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.84
+    },
+    {
+     "rank": 34,
+     "id": "com.playrix.frozenpeak",
+     "name": "Snowbound Adventure",
+     "publisher": "Playrix",
+     "icon": "https://play-lh.googleusercontent.com/tvWyuwdUdSEWYDh69I7mIT9qUikp72mHHdRjGIcs2ffuN3HJcQ6-0GMPBVmovAroLSqObngszmVNkjWmPk0A",
+     "url": "https://play.google.com/store/apps/details?id=com.playrix.frozenpeak",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.8617887
+    },
+    {
+     "rank": 35,
+     "id": "com.morningwakeup.reel",
+     "name": "Wake Reel",
+     "publisher": "DAEMEX STUDIO",
+     "icon": "https://play-lh.googleusercontent.com/FT-3FgSrF0wtpDUhjlMZqwsgQyvUrxSUu8Zacy5EZE_tKrlDPHH8qESOy5pgQfxUGa1mqT24uBGshh4BhsS4",
+     "url": "https://play.google.com/store/apps/details?id=com.morningwakeup.reel",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.76
+    },
+    {
+     "rank": 36,
+     "id": "com.onepunch.battleground",
+     "name": "Punch Arena: Battle Clash",
+     "publisher": "Logic Apz",
+     "icon": "https://play-lh.googleusercontent.com/6iVGNbrX__HqSro_rnSQ4wtq7IUr8ccyi0sf2rCrIehD7-OsLiaHlLN008j-y0nl88wkcshCUj4Iiiyt7jNu",
+     "url": "https://play.google.com/store/apps/details?id=com.onepunch.battleground",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 2.642857
+    },
+    {
+     "rank": 37,
+     "id": "com.airo.fashionscapes.clothes.sort.makeover.story.puzzle.game",
+     "name": "Fashionscapes™: Makeover Story",
+     "publisher": "Airo Puzzle Games",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZTeVWzwKcZSroKXk2yi5RO5AoIUCOHGoKch34crnheo7ZxMkcoWB3PWqQWt2NBaP4BEqKlQ9vDBgpqH5RlQChWJMEPXxE",
+     "url": "https://play.google.com/store/apps/details?id=com.airo.fashionscapes.clothes.sort.makeover.story.puzzle.game",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.9423075
+    },
+    {
+     "rank": 38,
+     "id": "com.easybrain.rings.out.game",
+     "name": "Rings Out - Rotate Circles",
+     "publisher": "Easybrain",
+     "icon": "https://play-lh.googleusercontent.com/JhrxeXVhqikAx11mBWi5QTEJifeC_Dmr3LpkYjxAwy9IYs1XALxFZbG0lnqA7YcKTe-0xmfOBQHwf-8m-nGn",
+     "url": "https://play.google.com/store/apps/details?id=com.easybrain.rings.out.game",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.8923078
+    },
+    {
+     "rank": 39,
+     "id": "com.oakever.ring",
+     "name": "Rolling Rings",
+     "publisher": "Oakever Games",
+     "icon": "https://play-lh.googleusercontent.com/e5BtApecPQjue1pyuvuvxFi3Ouxl04yFg-ZpOgN4Y2_XRaB95nuMt1GrxZzZBhXBo3lTpPl1XDv0gKJABE2rOw",
+     "url": "https://play.google.com/store/apps/details?id=com.oakever.ring",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.982609
+    },
+    {
+     "rank": 40,
+     "id": "com.bma.pool",
+     "name": "Break Master Ace",
+     "publisher": "Shuping",
+     "icon": "https://play-lh.googleusercontent.com/Oywlz-MibxHFDL-0nJAOAK_RnhiC0N7zao_xFkFMGeccRrHvlOKaRDburhlre5F9DaR5JVoHDV951VSaxpuAbQ",
+     "url": "https://play.google.com/store/apps/details?id=com.bma.pool",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.5728154
+    },
+    {
+     "rank": 41,
+     "id": "com.yourdaddypranksimulator",
+     "name": "Where is Your Daddy",
+     "publisher": "StarPlay Game",
+     "icon": "https://play-lh.googleusercontent.com/WOv45Q3PlOGctYYpQlv-5rque660gvvFThq7Al-MPOvm4gdfX3i_S3n_1Tqm0oUTQMYLEClGlCLBe0nHE3vkPg",
+     "url": "https://play.google.com/store/apps/details?id=com.yourdaddypranksimulator",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 2.6153846
+    },
+    {
+     "rank": 42,
+     "id": "com.MandcatGames.Gilla",
+     "name": "Gilla: Online Multiplayer",
+     "publisher": "Mandcat LLC",
+     "icon": "https://play-lh.googleusercontent.com/Z2GnaEpikmfItCgk1SilZdTKYUsfWqPnD8SPqOO90ztdb93L-0yE10Z-ADmmor35VTit1JZr5_2sJNd2QDbo0uM",
+     "url": "https://play.google.com/store/apps/details?id=com.MandcatGames.Gilla",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 2.2727273
+    },
+    {
+     "rank": 43,
+     "id": "com.easybrain.bolt.slide.game",
+     "name": "Slide Out - Tap Block Puzzle",
+     "publisher": "Easybrain",
+     "icon": "https://play-lh.googleusercontent.com/cpbJu7xaCaWHEgONN0w4Fq9OmdJWNRYXWAZhGBf4gEAVpwf9L-SuV3ffN7NrOG8n-i7sN-yUVbIiCIjte50htQ",
+     "url": "https://play.google.com/store/apps/details?id=com.easybrain.bolt.slide.game",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.815534
+    },
+    {
+     "rank": 44,
+     "id": "com.fidgettradingdumplingcardsgame",
+     "name": "Dirt Town: Road Builder 3D",
+     "publisher": "Sehru Tec",
+     "icon": "https://play-lh.googleusercontent.com/JacxFue_QLURLZFV8mjuCTfSLXCQcI9Up-zndZyjfNC5pgYp_W8QJlcMNlhMqrcWs4NEmB5pWuPTjmx8w0TrDg",
+     "url": "https://play.google.com/store/apps/details?id=com.fidgettradingdumplingcardsgame",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 1.3555555
+    },
+    {
+     "rank": 45,
+     "id": "com.cookingjoy.chef.kitchen.restaurant.game",
+     "name": "Cooking Joy",
+     "publisher": "gameone",
+     "icon": "https://play-lh.googleusercontent.com/1LyXBLK1-99d0brBuXsUTkpC9RunhI4di17TUcQxxpW03ru5keLbUTa54mYoZNqZT6sEw4hBxw5619gFERmepw",
+     "url": "https://play.google.com/store/apps/details?id=com.cookingjoy.chef.kitchen.restaurant.game",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.864865
+    },
+    {
+     "rank": 46,
+     "id": "com.luckystargame.fs",
+     "name": "Clover Tales: Idle Adventure",
+     "publisher": "LUCKYSTAR NETWORK LIMITED",
+     "icon": "https://play-lh.googleusercontent.com/MhhIncZWcnwBq_8edBW_dPsjtJi31nAwz0l7_ha4USeEB8XPvDi0RCbrfCNnF072h9d4G2cKnNPbEwYafiSrEQ",
+     "url": "https://play.google.com/store/apps/details?id=com.luckystargame.fs",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.131783
+    },
+    {
+     "rank": 47,
+     "id": "com.miniclip.crime1",
+     "name": "Pure Crime: Gangster City RP",
+     "publisher": "Miniclip.com",
+     "icon": "https://play-lh.googleusercontent.com/6MTnbcD6qdNUBKhjc4AbM-jACIchXRUTEVtzh1nOicSe8xJuZVST-nxaFRFQKs7-pD6ribzV-WVwga_y7LEF",
+     "url": "https://play.google.com/store/apps/details?id=com.miniclip.crime1",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.7714286
+    },
+    {
+     "rank": 48,
+     "id": "com.luc8ky.mahjongpop",
+     "name": "Lucky Mahjong Pop!",
+     "publisher": "Sumber Dev",
+     "icon": "https://play-lh.googleusercontent.com/gd68UTZBnmwllx1YoddkzeZOnpkMJ0Ef83I7lwTEkD5Fn7MzWAQOcHbaVIRmVwu0svr3JV23-L6tB4XDGSjhx6E",
+     "url": "https://play.google.com/store/apps/details?id=com.luc8ky.mahjongpop",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.048193
+    },
+    {
+     "rank": 49,
+     "id": "com.gamepark.bike.driving.gangster.games",
+     "name": "Bike Driving Gangster Game 3D",
+     "publisher": "GamePark",
+     "icon": "https://play-lh.googleusercontent.com/ryKSH6u3FVWwxKnIMqasGpo5jybGkYDjr36SyZ6woYO-OFYVYgQX4EfHb7gWXho6Pe26h6_Khb36qvIu6ohs8A",
+     "url": "https://play.google.com/store/apps/details?id=com.gamepark.bike.driving.gangster.games",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.4166665
+    },
+    {
+     "rank": 50,
+     "id": "com.peg.gangster.game.crime.game",
+     "name": "Sheru Bhai Game Life Simulator",
+     "publisher": "PrimElite Game",
+     "icon": "https://play-lh.googleusercontent.com/NOGJTv1ODGO4uUKGKDNoWNZFEcyi_JrzC3ljMwPArgvnINsjw-DU2qCdC56Upt9jx6RHTbZrAzvwJrjHiGvGp0Y",
+     "url": "https://play.google.com/store/apps/details?id=com.peg.gangster.game.crime.game",
+     "genres": [
+      "Games"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": null
     }
    ],
    "free_puzzle": [
@@ -13290,7 +13992,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.854569
+     "score": 4.8540053
     },
     {
      "rank": 3,
@@ -13304,7 +14006,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.667708
+     "score": 4.6680207
     },
     {
      "rank": 4,
@@ -13346,7 +14048,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8305354
+     "score": 4.8305893
     },
     {
      "rank": 7,
@@ -13360,7 +14062,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.408597
+     "score": 4.408911
     },
     {
      "rank": 8,
@@ -13374,7 +14076,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.933876
+     "score": 4.93386
     },
     {
      "rank": 9,
@@ -13416,7 +14118,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.715998
+     "score": 4.7163444
     },
     {
      "rank": 12,
@@ -13444,7 +14146,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.4830213
+     "score": 4.48292
     },
     {
      "rank": 14,
@@ -13458,7 +14160,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5540257
+     "score": 4.553684
     },
     {
      "rank": 15,
@@ -13476,6 +14178,20 @@
     },
     {
      "rank": 16,
+     "id": "line.tangle.twist.away.puzzle",
+     "name": "Line Tangle",
+     "publisher": "BLANKZONET PTE. LTD.",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbg10_TVqn4_L1blhmlbtIGHeAURwW5TSywljHnFup-ltlioilUmTGMricgwFaeVc7wR8Pt0BpQclRu8qxouogEE-u8MkDN",
+     "url": "https://play.google.com/store/apps/details?id=line.tangle.twist.away.puzzle",
+     "genres": [
+      "Puzzle"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.931746
+    },
+    {
+     "rank": 17,
      "id": "com.nebula.ropesort",
      "name": "Rope Sort!",
      "publisher": "Nebula  Studio",
@@ -13486,10 +14202,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8197145
+     "score": 4.821566
     },
     {
-     "rank": 17,
+     "rank": 18,
      "id": "sorting.games.goods.sort.triple.match3d.puzzle.stuff",
      "name": "Goods Puzzle: 3D Sorting Games",
      "publisher": "Guru Puzzle Game",
@@ -13503,20 +14219,6 @@
      "score": 4.911016
     },
     {
-     "rank": 18,
-     "id": "line.tangle.twist.away.puzzle",
-     "name": "Line Tangle",
-     "publisher": "BLANKZONET PTE. LTD.",
-     "icon": "https://play-lh.googleusercontent.com/ev4qfNoOz3xFHRxHqBfbuG0_Ri8EWnV9H2ZEKnmyW-QK-o_fmhjDOHENmxSPlx9yy-xjsAViTRDDf7xu8po28Po",
-     "url": "https://play.google.com/store/apps/details?id=line.tangle.twist.away.puzzle",
-     "genres": [
-      "Puzzle"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.930308
-    },
-    {
      "rank": 19,
      "id": "com.oakever.arrows",
      "name": "Amaze GO!™",
@@ -13528,7 +14230,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8477015
+     "score": 4.8482394
     },
     {
      "rank": 20,
@@ -13556,7 +14258,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.455259
+     "score": 4.455544
     },
     {
      "rank": 22,
@@ -13584,7 +14286,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5124474
+     "score": 4.512218
     },
     {
      "rank": 24,
@@ -13612,7 +14314,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.881712
+     "score": 4.8822618
     },
     {
      "rank": 26,
@@ -13626,7 +14328,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7619624
+     "score": 4.7623343
     },
     {
      "rank": 27,
@@ -13640,7 +14342,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5839415
+     "score": 4.5869565
     },
     {
      "rank": 28,
@@ -13756,6 +14458,20 @@
     },
     {
      "rank": 36,
+     "id": "com.mahjong.master.solitaire.match.puzzle",
+     "name": "Mahjong Master: Daily Match",
+     "publisher": "Mindful Daily Puzzles",
+     "icon": "https://play-lh.googleusercontent.com/nUHFn87Lc2AifraSGdQH3DnwOZNzwEj25zYYk3qz3lsxsAa5p_RbXwCHZg38XpZMOcc4KQqlSMWJHfZiBMzErQ",
+     "url": "https://play.google.com/store/apps/details?id=com.mahjong.master.solitaire.match.puzzle",
+     "genres": [
+      "Puzzle"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.926989
+    },
+    {
+     "rank": 37,
      "id": "sort.casual.color.cat.puzzle.match",
      "name": "Cutie Sort",
      "publisher": "Ladaneta Games",
@@ -13769,7 +14485,7 @@
      "score": 4.862403
     },
     {
-     "rank": 37,
+     "rank": 38,
      "id": "com.thrivegames.bashbest",
      "name": "Tiki Smash! Smashing game",
      "publisher": "PeopleFun",
@@ -13783,7 +14499,7 @@
      "score": 4.825688
     },
     {
-     "rank": 38,
+     "rank": 39,
      "id": "com.GybeGames.ColorBlockJam",
      "name": "Color Block Jam",
      "publisher": "Rollic Games",
@@ -13797,7 +14513,7 @@
      "score": 4.1663294
     },
     {
-     "rank": 39,
+     "rank": 40,
      "id": "find.tidy.house.sort.puzzle.game",
      "name": "Tidy House: Find Objects",
      "publisher": "Shycheese",
@@ -13809,20 +14525,6 @@
      "release_date": "",
      "price": "",
      "score": 4.7265625
-    },
-    {
-     "rank": 40,
-     "id": "com.mahjong.master.solitaire.match.puzzle",
-     "name": "Mahjong Master: Daily Match",
-     "publisher": "Mindful Daily Puzzles",
-     "icon": "https://play-lh.googleusercontent.com/nUHFn87Lc2AifraSGdQH3DnwOZNzwEj25zYYk3qz3lsxsAa5p_RbXwCHZg38XpZMOcc4KQqlSMWJHfZiBMzErQ",
-     "url": "https://play.google.com/store/apps/details?id=com.mahjong.master.solitaire.match.puzzle",
-     "genres": [
-      "Puzzle"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.9269986
     },
     {
      "rank": 41,
@@ -13850,7 +14552,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8455625
+     "score": 4.845553
     },
     {
      "rank": 43,
@@ -13920,7 +14622,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.918545
+     "score": 4.918535
     },
     {
      "rank": 48,
@@ -13978,7 +14680,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.408597
+     "score": 4.409064
     },
     {
      "rank": 2,
@@ -13992,7 +14694,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6361885
+     "score": 4.636186
     },
     {
      "rank": 3,
@@ -14034,7 +14736,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.625474
+     "score": 4.6254697
     },
     {
      "rank": 6,
@@ -14048,7 +14750,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.455259
+     "score": 4.455544
     },
     {
      "rank": 7,
@@ -14076,7 +14778,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.866938
+     "score": 4.866848
     },
     {
      "rank": 9,
@@ -14174,7 +14876,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7486186
+     "score": 4.7497888
     },
     {
      "rank": 16,
@@ -14314,7 +15016,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.488228
+     "score": 4.488545
     },
     {
      "rank": 26,
@@ -14342,7 +15044,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.447512
+     "score": 4.4474993
     },
     {
      "rank": 28,
@@ -14370,7 +15072,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.527313
+     "score": 4.527445
     },
     {
      "rank": 30,
@@ -14552,7 +15254,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.4830213
+     "score": 4.48292
     },
     {
      "rank": 43,
@@ -14566,7 +15268,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.836653
+     "score": 4.836
     },
     {
      "rank": 44,
@@ -14694,7 +15396,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8812294
+     "score": 4.88118
     },
     {
      "rank": 3,
@@ -14750,7 +15452,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6935325
+     "score": 4.6972113
     },
     {
      "rank": 7,
@@ -14778,7 +15480,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3647118
+     "score": 4.364607
     },
     {
      "rank": 9,
@@ -15002,7 +15704,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7246375
+     "score": 4.7285714
     },
     {
      "rank": 25,
@@ -15016,7 +15718,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.6368737
+     "score": 3.636655
     },
     {
      "rank": 26,
@@ -15030,7 +15732,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5016003
+     "score": 4.501812
     },
     {
      "rank": 27,
@@ -15044,7 +15746,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.4027233
+     "score": 4.402727
     },
     {
      "rank": 28,
@@ -15114,7 +15816,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.0879183
+     "score": 4.0876017
     },
     {
      "rank": 33,
@@ -15184,7 +15886,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6894884
+     "score": 4.689665
     },
     {
      "rank": 38,
@@ -15198,7 +15900,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.0754
+     "score": 4.075576
     },
     {
      "rank": 39,
@@ -15396,7 +16098,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.0650144
+     "score": 4.06507
     },
     {
      "rank": 3,
@@ -15410,7 +16112,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.052665
+     "score": 4.0527973
     },
     {
      "rank": 4,
@@ -15522,7 +16224,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6935325
+     "score": 4.6972113
     },
     {
      "rank": 12,
@@ -15592,7 +16294,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.4027233
+     "score": 4.4027157
     },
     {
      "rank": 17,
@@ -15606,7 +16308,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.750694
+     "score": 4.7507925
     },
     {
      "rank": 18,
@@ -15620,7 +16322,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8812294
+     "score": 4.88118
     },
     {
      "rank": 19,
@@ -15928,7 +16630,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.529827
+     "score": 4.529854
     },
     {
      "rank": 41,
@@ -16084,7 +16786,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.718563
+     "score": 4.6
     },
     {
      "rank": 2,
@@ -16098,7 +16800,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.738718
+     "score": 4.7388515
     },
     {
      "rank": 3,
@@ -16126,7 +16828,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3092456
+     "score": 4.3094635
     },
     {
      "rank": 5,
@@ -16140,7 +16842,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5701947
+     "score": 4.5701776
     },
     {
      "rank": 6,
@@ -16154,7 +16856,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6470184
+     "score": 4.6470056
     },
     {
      "rank": 7,
@@ -16214,20 +16916,6 @@
     },
     {
      "rank": 11,
-     "id": "com.bandainamcoent.bleach_mh_ww",
-     "name": "BLEACH Mirrors High",
-     "publisher": "Bandai Namco Entertainment Inc.",
-     "icon": "https://play-lh.googleusercontent.com/jAZJA-_uGa3QZ6SyHWBnIlguj5xQ9r071KD58Waki5onby5f69MDZu2NheMvQpfq_uKiuMLZIJvGWHqtuu8oWg",
-     "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.bleach_mh_ww",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.4860616
-    },
-    {
-     "rank": 12,
      "id": "com.NewFolderGames.IAmSecurirty",
      "name": "I Am Security",
      "publisher": "Estoty",
@@ -16239,6 +16927,20 @@
      "release_date": "",
      "price": "",
      "score": 4.631103
+    },
+    {
+     "rank": 12,
+     "id": "com.bandainamcoent.bleach_mh_ww",
+     "name": "BLEACH Mirrors High",
+     "publisher": "Bandai Namco Entertainment Inc.",
+     "icon": "https://play-lh.googleusercontent.com/jAZJA-_uGa3QZ6SyHWBnIlguj5xQ9r071KD58Waki5onby5f69MDZu2NheMvQpfq_uKiuMLZIJvGWHqtuu8oWg",
+     "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.bleach_mh_ww",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.4860616
     },
     {
      "rank": 13,
@@ -16256,34 +16958,6 @@
     },
     {
      "rank": 14,
-     "id": "com.ai.dungeon.master.android",
-     "name": "AI Dungeon Master & RPG Fablia",
-     "publisher": "Applogy Studio",
-     "icon": "https://play-lh.googleusercontent.com/ejFcy3zcf14U--OCGy3lM8y846ws1a2ntEqp5n0S89n9Yom9rrZFJdI3_elhWLzb5y6U_AULyqvFbASPDLqLhYE",
-     "url": "https://play.google.com/store/apps/details?id=com.ai.dungeon.master.android",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.633663
-    },
-    {
-     "rank": 15,
-     "id": "com.pockethaven.roguelegend",
-     "name": "Rogue Legend - Roguelike RPG",
-     "publisher": "PocketHaven",
-     "icon": "https://play-lh.googleusercontent.com/TJ2J_Xl-hXJ-067S_bG981LQgc1DbRAR3dCLATZ_ovXtB_Pj3yhxB2peGFMj2oD-iay-RxH0JKoT2ILjcPtT3aU",
-     "url": "https://play.google.com/store/apps/details?id=com.pockethaven.roguelegend",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.6580606
-    },
-    {
-     "rank": 16,
      "id": "com.ai.pizza.game.cooking.sim",
      "name": "kitchen Set - Cooking Games",
      "publisher": "Westfield Corporation",
@@ -16297,7 +16971,21 @@
      "score": 3.3913043
     },
     {
-     "rank": 17,
+     "rank": 15,
+     "id": "com.ai.dungeon.master.android",
+     "name": "AI Dungeon Master & RPG Fablia",
+     "publisher": "Applogy Studio",
+     "icon": "https://play-lh.googleusercontent.com/ejFcy3zcf14U--OCGy3lM8y846ws1a2ntEqp5n0S89n9Yom9rrZFJdI3_elhWLzb5y6U_AULyqvFbASPDLqLhYE",
+     "url": "https://play.google.com/store/apps/details?id=com.ai.dungeon.master.android",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.633663
+    },
+    {
+     "rank": 16,
      "id": "com.hg.cup.cake.maker.bakery.shop.cooking.game",
      "name": "Cake Maker DIY: Baking Games",
      "publisher": "The Fashion Valley",
@@ -16311,7 +16999,7 @@
      "score": 4.5483303
     },
     {
-     "rank": 18,
+     "rank": 17,
      "id": "com.bbg.car.wash.repair.garage.games",
      "name": "Car Wash: Auto Repair Garage",
      "publisher": "HAPPY TAPPY STUDIO",
@@ -16323,6 +17011,20 @@
      "release_date": "",
      "price": "",
      "score": 4.7359815
+    },
+    {
+     "rank": 18,
+     "id": "com.pockethaven.roguelegend",
+     "name": "Rogue Legend - Roguelike RPG",
+     "publisher": "PocketHaven",
+     "icon": "https://play-lh.googleusercontent.com/TJ2J_Xl-hXJ-067S_bG981LQgc1DbRAR3dCLATZ_ovXtB_Pj3yhxB2peGFMj2oD-iay-RxH0JKoT2ILjcPtT3aU",
+     "url": "https://play.google.com/store/apps/details?id=com.pockethaven.roguelegend",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.6580606
     },
     {
      "rank": 19,
@@ -16364,24 +17066,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7615385
+     "score": 4.7633586
     },
     {
      "rank": 22,
-     "id": "com.luckystargame.fs",
-     "name": "Clover Tales: Idle Adventure",
-     "publisher": "LUCKYSTAR NETWORK LIMITED",
-     "icon": "https://play-lh.googleusercontent.com/MhhIncZWcnwBq_8edBW_dPsjtJi31nAwz0l7_ha4USeEB8XPvDi0RCbrfCNnF072h9d4G2cKnNPbEwYafiSrEQ",
-     "url": "https://play.google.com/store/apps/details?id=com.luckystargame.fs",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.141732
-    },
-    {
-     "rank": 23,
      "id": "com.crazylabs.monster.high",
      "name": "Monster High™ Beauty Salon",
      "publisher": "CrazyLabs LTD",
@@ -16395,21 +17083,21 @@
      "score": 4.485308
     },
     {
-     "rank": 24,
-     "id": "com.grand.launcher",
-     "name": "Grand Mobile: RP Open World",
-     "publisher": "Dynamic Technologies TOO",
-     "icon": "https://play-lh.googleusercontent.com/eg2q7sYsz2lsNWdmlM6fMOmO1ySPvEkXpTpTX49IgCRo3e-Ra__STpQ5GFK0Q0eSeQ-achOm-hFPWISKWMl7",
-     "url": "https://play.google.com/store/apps/details?id=com.grand.launcher",
+     "rank": 23,
+     "id": "com.luckystargame.fs",
+     "name": "Clover Tales: Idle Adventure",
+     "publisher": "LUCKYSTAR NETWORK LIMITED",
+     "icon": "https://play-lh.googleusercontent.com/MhhIncZWcnwBq_8edBW_dPsjtJi31nAwz0l7_ha4USeEB8XPvDi0RCbrfCNnF072h9d4G2cKnNPbEwYafiSrEQ",
+     "url": "https://play.google.com/store/apps/details?id=com.luckystargame.fs",
      "genres": [
       "Role Playing"
      ],
      "release_date": "",
      "price": "",
-     "score": 3.6376812
+     "score": 4.131783
     },
     {
-     "rank": 25,
+     "rank": 24,
      "id": "com.funcell.pawndon",
      "name": "Pawn to Don Mafia Crime Story",
      "publisher": "Funcell Games Pvt Ltd",
@@ -16421,6 +17109,20 @@
      "release_date": "",
      "price": "",
      "score": 4.65873
+    },
+    {
+     "rank": 25,
+     "id": "com.grand.launcher",
+     "name": "Grand Mobile: RP Open World",
+     "publisher": "Dynamic Technologies TOO",
+     "icon": "https://play-lh.googleusercontent.com/eg2q7sYsz2lsNWdmlM6fMOmO1ySPvEkXpTpTX49IgCRo3e-Ra__STpQ5GFK0Q0eSeQ-achOm-hFPWISKWMl7",
+     "url": "https://play.google.com/store/apps/details?id=com.grand.launcher",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 3.6376812
     },
     {
      "rank": 26,
@@ -16466,34 +17168,6 @@
     },
     {
      "rank": 29,
-     "id": "neverending.ai.challenge.neverending",
-     "name": "Neverending: AI Challenge",
-     "publisher": "APPFACTORY GLOBAL PTE. LTD.",
-     "icon": "https://play-lh.googleusercontent.com/T_PAuTwULhyMz_CiGR5I-JW60312n3VlobQ6Eg9o9VEDh7NtWipAlIO-cY7YcXwgZEAz6-21hXNTfyCk4_IOJ3g",
-     "url": "https://play.google.com/store/apps/details?id=neverending.ai.challenge.neverending",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 3.0652778
-    },
-    {
-     "rank": 30,
-     "id": "com.playbrew.tanks",
-     "name": "Steelborn: Tank Idle RPG",
-     "publisher": "SayGames Ltd",
-     "icon": "https://play-lh.googleusercontent.com/zls6epO26xrJaT4hG431JXd9-wcYgKcoTCifWWQYOkIAqrU54wACSyQtODfLKvaoj22ZgKxGDyyoidnHsI186Co",
-     "url": "https://play.google.com/store/apps/details?id=com.playbrew.tanks",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.132979
-    },
-    {
-     "rank": 31,
      "id": "com.Orihalcon.BridgeContructorAdventure",
      "name": "Urban Life: Campus Story",
      "publisher": "Orihalcon",
@@ -16507,6 +17181,34 @@
      "score": 3.4313726
     },
     {
+     "rank": 30,
+     "id": "neverending.ai.challenge.neverending",
+     "name": "Neverending: AI Challenge",
+     "publisher": "APPFACTORY GLOBAL PTE. LTD.",
+     "icon": "https://play-lh.googleusercontent.com/T_PAuTwULhyMz_CiGR5I-JW60312n3VlobQ6Eg9o9VEDh7NtWipAlIO-cY7YcXwgZEAz6-21hXNTfyCk4_IOJ3g",
+     "url": "https://play.google.com/store/apps/details?id=neverending.ai.challenge.neverending",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 3.0652778
+    },
+    {
+     "rank": 31,
+     "id": "com.playbrew.tanks",
+     "name": "Steelborn: Tank Idle RPG",
+     "publisher": "SayGames Ltd",
+     "icon": "https://play-lh.googleusercontent.com/zls6epO26xrJaT4hG431JXd9-wcYgKcoTCifWWQYOkIAqrU54wACSyQtODfLKvaoj22ZgKxGDyyoidnHsI186Co",
+     "url": "https://play.google.com/store/apps/details?id=com.playbrew.tanks",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.132979
+    },
+    {
      "rank": 32,
      "id": "com.grand.gangster.games",
      "name": "Gangster Mafia Openworld Crime",
@@ -16518,7 +17220,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3703704
+     "score": 4.3584905
     },
     {
      "rank": 33,
@@ -16550,104 +17252,6 @@
     },
     {
      "rank": 35,
-     "id": "hitzone.anima.spirit.guardians",
-     "name": "Invokers: Titan Legacy",
-     "publisher": "HitZone",
-     "icon": "https://play-lh.googleusercontent.com/KDktut_NByIwOyaJg7KdOZqRoUfRHYBXn5X9aSiU-1AW84iTFcyxZ1dBPWwUMbyxMR0EQhAGIuttzJ04NhcfSQ",
-     "url": "https://play.google.com/store/apps/details?id=hitzone.anima.spirit.guardians",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.7252746
-    },
-    {
-     "rank": 36,
-     "id": "com.NewFolderGames.TaxiDriver",
-     "name": "I Am Taxi Driver",
-     "publisher": "Estoty",
-     "icon": "https://play-lh.googleusercontent.com/LJvxfa_699S3ZsBv535ytn-x-POnYvVmb2OSagsIn6K1UJH4GcyklumEOAHUVSEpkbMvdlQuY7wufL1o9sVeRg",
-     "url": "https://play.google.com/store/apps/details?id=com.NewFolderGames.TaxiDriver",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.6904764
-    },
-    {
-     "rank": 37,
-     "id": "net.gameduo.jt",
-     "name": "Soul Stealer : Devouring Blade",
-     "publisher": "Gameduo",
-     "icon": "https://play-lh.googleusercontent.com/dB2Bhfw6ZOBeGtR9fzap_dobH3xfEqXOEfgRJ-fU5PiRQ4YhFhGwhYkANtiPPfEAZuaHJz4RoMWq3B4I74tp5Q",
-     "url": "https://play.google.com/store/apps/details?id=net.gameduo.jt",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.546296
-    },
-    {
-     "rank": 38,
-     "id": "com.tgc.sky.android",
-     "name": "Sky: Children of the Light",
-     "publisher": "thatgamecompany inc",
-     "icon": "https://play-lh.googleusercontent.com/WBrFmea-56AVIz9PT2p0my6axz38cYGa53hZfT2Pz75-mDHlDYo55Qyg_415xOWOBVzydATkMmrdtixpC2wuhg",
-     "url": "https://play.google.com/store/apps/details?id=com.tgc.sky.android",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.5034795
-    },
-    {
-     "rank": 39,
-     "id": "jp.pokemon.pokemonquest",
-     "name": "Pokémon Quest",
-     "publisher": "The Pokémon Company",
-     "icon": "https://play-lh.googleusercontent.com/y-crMzY4wy7nrQdxZlIvIXmbsMFFRvamQikkW5SnOFurfT_tbNr-O4e2edTM-Ed1Xce4y31J9Amfku7QfClp",
-     "url": "https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.223735
-    },
-    {
-     "rank": 40,
-     "id": "com.cww.laststronghold",
-     "name": "Last Stronghold: Idle Survival",
-     "publisher": "SayGames Ltd",
-     "icon": "https://play-lh.googleusercontent.com/wcR3V0hCG9TEJbeSEg0CJk8QuQ0HH2Eyj5RSvfSaZCWvhLcwmvP2Y4v7osYwjYJbzj1o9Z8RlmAmF0SWE55l0A",
-     "url": "https://play.google.com/store/apps/details?id=com.cww.laststronghold",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.4389887
-    },
-    {
-     "rank": 41,
-     "id": "com.wasteland.heart",
-     "name": "Wasteland Life: Survival Idle",
-     "publisher": "SayGames Ltd",
-     "icon": "https://play-lh.googleusercontent.com/FkzWK15CmlUhs6Ckny1nkUqc4G0VfP3zyVhc9JF2Smr4Wmo-QkkSv-HyG0AlaFD6SCkxBvF8LZM4gKvpra9Lsmo",
-     "url": "https://play.google.com/store/apps/details?id=com.wasteland.heart",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 3.8725963
-    },
-    {
-     "rank": 42,
      "id": "ai.enjoy.nightstand",
      "name": "Moonfever: Romance Stories",
      "publisher": "Enjoy Global, Inc.",
@@ -16661,7 +17265,119 @@
      "score": 4.566372
     },
     {
+     "rank": 36,
+     "id": "hitzone.anima.spirit.guardians",
+     "name": "Invokers: Titan Legacy",
+     "publisher": "HitZone",
+     "icon": "https://play-lh.googleusercontent.com/KDktut_NByIwOyaJg7KdOZqRoUfRHYBXn5X9aSiU-1AW84iTFcyxZ1dBPWwUMbyxMR0EQhAGIuttzJ04NhcfSQ",
+     "url": "https://play.google.com/store/apps/details?id=hitzone.anima.spirit.guardians",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.7252746
+    },
+    {
+     "rank": 37,
+     "id": "com.NewFolderGames.TaxiDriver",
+     "name": "I Am Taxi Driver",
+     "publisher": "Estoty",
+     "icon": "https://play-lh.googleusercontent.com/LJvxfa_699S3ZsBv535ytn-x-POnYvVmb2OSagsIn6K1UJH4GcyklumEOAHUVSEpkbMvdlQuY7wufL1o9sVeRg",
+     "url": "https://play.google.com/store/apps/details?id=com.NewFolderGames.TaxiDriver",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.6904764
+    },
+    {
+     "rank": 38,
+     "id": "net.gameduo.jt",
+     "name": "Soul Stealer : Devouring Blade",
+     "publisher": "Gameduo",
+     "icon": "https://play-lh.googleusercontent.com/dB2Bhfw6ZOBeGtR9fzap_dobH3xfEqXOEfgRJ-fU5PiRQ4YhFhGwhYkANtiPPfEAZuaHJz4RoMWq3B4I74tp5Q",
+     "url": "https://play.google.com/store/apps/details?id=net.gameduo.jt",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.546296
+    },
+    {
+     "rank": 39,
+     "id": "com.tgc.sky.android",
+     "name": "Sky: Children of the Light",
+     "publisher": "thatgamecompany inc",
+     "icon": "https://play-lh.googleusercontent.com/WBrFmea-56AVIz9PT2p0my6axz38cYGa53hZfT2Pz75-mDHlDYo55Qyg_415xOWOBVzydATkMmrdtixpC2wuhg",
+     "url": "https://play.google.com/store/apps/details?id=com.tgc.sky.android",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.5034795
+    },
+    {
+     "rank": 40,
+     "id": "jp.pokemon.pokemonquest",
+     "name": "Pokémon Quest",
+     "publisher": "The Pokémon Company",
+     "icon": "https://play-lh.googleusercontent.com/y-crMzY4wy7nrQdxZlIvIXmbsMFFRvamQikkW5SnOFurfT_tbNr-O4e2edTM-Ed1Xce4y31J9Amfku7QfClp",
+     "url": "https://play.google.com/store/apps/details?id=jp.pokemon.pokemonquest",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.223735
+    },
+    {
+     "rank": 41,
+     "id": "com.cww.laststronghold",
+     "name": "Last Stronghold: Idle Survival",
+     "publisher": "SayGames Ltd",
+     "icon": "https://play-lh.googleusercontent.com/wcR3V0hCG9TEJbeSEg0CJk8QuQ0HH2Eyj5RSvfSaZCWvhLcwmvP2Y4v7osYwjYJbzj1o9Z8RlmAmF0SWE55l0A",
+     "url": "https://play.google.com/store/apps/details?id=com.cww.laststronghold",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.4389887
+    },
+    {
+     "rank": 42,
+     "id": "com.loot.adventure.idle",
+     "name": "Loot Adventure - Battle Run",
+     "publisher": "SayGames Ltd",
+     "icon": "https://play-lh.googleusercontent.com/8CenW8sTIrVsJpnmbbK2FwKGbfXtU1vyD2fAirvYSdOLm86G0nM6cxtTn-7o6Kh0YOJTa1pKoltGv5ULJHhy6HE",
+     "url": "https://play.google.com/store/apps/details?id=com.loot.adventure.idle",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.392157
+    },
+    {
      "rank": 43,
+     "id": "com.wasteland.heart",
+     "name": "Wasteland Life: Survival Idle",
+     "publisher": "SayGames Ltd",
+     "icon": "https://play-lh.googleusercontent.com/FkzWK15CmlUhs6Ckny1nkUqc4G0VfP3zyVhc9JF2Smr4Wmo-QkkSv-HyG0AlaFD6SCkxBvF8LZM4gKvpra9Lsmo",
+     "url": "https://play.google.com/store/apps/details?id=com.wasteland.heart",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 3.8725963
+    },
+    {
+     "rank": 44,
      "id": "com.rabbithole.cardofdemonslayer",
      "name": "Card of Demon Slayer: Deck RPG",
      "publisher": "CookApps",
@@ -16675,7 +17391,7 @@
      "score": 4.047619
     },
     {
-     "rank": 44,
+     "rank": 45,
      "id": "com.rlg.future.robot.transform.car.racing",
      "name": "Rope Action City Fighting Game",
      "publisher": "HitBox Games",
@@ -16689,7 +17405,7 @@
      "score": 4.47
     },
     {
-     "rank": 45,
+     "rank": 46,
      "id": "com.studio501.cuphero",
      "name": "Cup Heroes",
      "publisher": "VOODOO",
@@ -16701,20 +17417,6 @@
      "release_date": "",
      "price": "",
      "score": 3.9201727
-    },
-    {
-     "rank": 46,
-     "id": "com.loot.adventure.idle",
-     "name": "Loot Adventure - Battle Run",
-     "publisher": "SayGames Ltd",
-     "icon": "https://play-lh.googleusercontent.com/8CenW8sTIrVsJpnmbbK2FwKGbfXtU1vyD2fAirvYSdOLm86G0nM6cxtTn-7o6Kh0YOJTa1pKoltGv5ULJHhy6HE",
-     "url": "https://play.google.com/store/apps/details?id=com.loot.adventure.idle",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.3861384
     },
     {
      "rank": 47,
@@ -16786,7 +17488,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6470184
+     "score": 4.6470056
     },
     {
      "rank": 2,
@@ -16828,7 +17530,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.680437
+     "score": 4.6804004
     },
     {
      "rank": 5,
@@ -16856,7 +17558,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5701947
+     "score": 4.5701776
     },
     {
      "rank": 7,
@@ -17052,7 +17754,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7106566
+     "score": 4.7105417
     },
     {
      "rank": 21,
@@ -17094,7 +17796,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3904214
+     "score": 4.390655
     },
     {
      "rank": 24,
@@ -17122,7 +17824,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7745333
+     "score": 4.774524
     },
     {
      "rank": 26,
@@ -17192,7 +17894,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3092456
+     "score": 4.3094635
     },
     {
      "rank": 31,
@@ -17238,6 +17940,20 @@
     },
     {
      "rank": 34,
+     "id": "ai.enjoy.nightstand",
+     "name": "Moonfever: Romance Stories",
+     "publisher": "Enjoy Global, Inc.",
+     "icon": "https://play-lh.googleusercontent.com/W5uMmxYYr4dRAxiVPbZkW2AMXdjwDDF8d1P-3e8A8OB1A4IAiAdbtF13HITOwTQ35RRYVMu9qk7HihwZ1csr",
+     "url": "https://play.google.com/store/apps/details?id=ai.enjoy.nightstand",
+     "genres": [
+      "Role Playing"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.566372
+    },
+    {
+     "rank": 35,
      "id": "com.farlightgames.igame.gp",
      "name": "AFK Journey",
      "publisher": "FARLIGHT",
@@ -17251,7 +17967,7 @@
      "score": 4.5249496
     },
     {
-     "rank": 35,
+     "rank": 36,
      "id": "com.lexenzolab.vs",
      "name": "Zombusters",
      "publisher": "voilà!",
@@ -17263,20 +17979,6 @@
      "release_date": "",
      "price": "",
      "score": 4.5136895
-    },
-    {
-     "rank": 36,
-     "id": "ai.enjoy.nightstand",
-     "name": "Moonfever: Romance Stories",
-     "publisher": "Enjoy Global, Inc.",
-     "icon": "https://play-lh.googleusercontent.com/W5uMmxYYr4dRAxiVPbZkW2AMXdjwDDF8d1P-3e8A8OB1A4IAiAdbtF13HITOwTQ35RRYVMu9qk7HihwZ1csr",
-     "url": "https://play.google.com/store/apps/details?id=ai.enjoy.nightstand",
-     "genres": [
-      "Role Playing"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.566372
     },
     {
      "rank": 37,
@@ -17502,7 +18204,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6409354
+     "score": 4.6408854
     },
     {
      "rank": 3,
@@ -17558,7 +18260,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.630585
+     "score": 4.630588
     },
     {
      "rank": 7,
@@ -17572,38 +18274,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.897844
+     "score": 4.897735
     },
     {
      "rank": 8,
-     "id": "io.voodoo.holeio",
-     "name": "Hole.io - Original Hole Game",
-     "publisher": "VOODOO",
-     "icon": "https://play-lh.googleusercontent.com/2q9ygrPOfZV35sLpnWnc74ItAGFTwsQjNEiQCiTqU73J3dIBbUsokWCNs7cimWXl3NyBHgjZM12km6hcoFdbEP8",
-     "url": "https://play.google.com/store/apps/details?id=io.voodoo.holeio",
-     "genres": [
-      "Casual"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 3.2312315
-    },
-    {
-     "rank": 9,
-     "id": "com.u1.relax.minigame3",
-     "name": "Mini Challenges: Calm Games",
-     "publisher": "UltraPub",
-     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaSLzFYZK_fEYps4kyhFyqObbfUjTfkIejtzdhXddNzqC2xz2Umj8mFfz26Yo36E_1XPvcB2dx55IVR3CTxBoK9lDffYUG2",
-     "url": "https://play.google.com/store/apps/details?id=com.u1.relax.minigame3",
-     "genres": [
-      "Casual"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.859813
-    },
-    {
-     "rank": 10,
      "id": "com.yg.mini.games",
      "name": "Relax Mini Games",
      "publisher": "SUPERIOR  STUDIO",
@@ -17617,6 +18291,34 @@
      "score": 4.6997247
     },
     {
+     "rank": 9,
+     "id": "io.voodoo.holeio",
+     "name": "Hole.io - Original Hole Game",
+     "publisher": "VOODOO",
+     "icon": "https://play-lh.googleusercontent.com/2q9ygrPOfZV35sLpnWnc74ItAGFTwsQjNEiQCiTqU73J3dIBbUsokWCNs7cimWXl3NyBHgjZM12km6hcoFdbEP8",
+     "url": "https://play.google.com/store/apps/details?id=io.voodoo.holeio",
+     "genres": [
+      "Casual"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 3.2313066
+    },
+    {
+     "rank": 10,
+     "id": "com.u1.relax.minigame3",
+     "name": "Mini Challenges: Calm Games",
+     "publisher": "UltraPub",
+     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaSLzFYZK_fEYps4kyhFyqObbfUjTfkIejtzdhXddNzqC2xz2Umj8mFfz26Yo36E_1XPvcB2dx55IVR3CTxBoK9lDffYUG2",
+     "url": "https://play.google.com/store/apps/details?id=com.u1.relax.minigame3",
+     "genres": [
+      "Casual"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.859813
+    },
+    {
      "rank": 11,
      "id": "com.RC58.fashion.arena.dressup.game",
      "name": "Fashion Arena: Dress Up Game",
@@ -17628,7 +18330,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.840909
+     "score": 3.8481014
     },
     {
      "rank": 12,
@@ -17642,7 +18344,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.2285714
+     "score": 4.261682
     },
     {
      "rank": 13,
@@ -17810,7 +18512,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.46789
+     "score": 4.4727273
     },
     {
      "rank": 25,
@@ -17866,7 +18568,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5900903
+     "score": 4.6063347
     },
     {
      "rank": 29,
@@ -17926,6 +18628,20 @@
     },
     {
      "rank": 33,
+     "id": "com.animal.hunter.shooting.apex",
+     "name": "Apex Sniper: Animal Hunt",
+     "publisher": "CozyCraft",
+     "icon": "https://play-lh.googleusercontent.com/Bzr1B0c8RVab026mwOT7ELHcoM6AberFqepgd7Xi440ZOCXAP_YHFfnin-cuBZp--5T3wzpVWeM-GZJHOiRjINg",
+     "url": "https://play.google.com/store/apps/details?id=com.animal.hunter.shooting.apex",
+     "genres": [
+      "Casual"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.560166
+    },
+    {
+     "rank": 34,
      "id": "com.JindoBlu.OfflineGames",
      "name": "Offline Games - No Wifi Games",
      "publisher": "JindoBlu",
@@ -17939,7 +18655,7 @@
      "score": 4.577211
     },
     {
-     "rank": 34,
+     "rank": 35,
      "id": "com.surprise.toy.d3",
      "name": "Super Toy 3D",
      "publisher": "SayGames Ltd",
@@ -17950,21 +18666,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3387356
-    },
-    {
-     "rank": 35,
-     "id": "com.animal.hunter.shooting.apex",
-     "name": "Apex Sniper: Animal Hunt",
-     "publisher": "CozyCraft",
-     "icon": "https://play-lh.googleusercontent.com/Bzr1B0c8RVab026mwOT7ELHcoM6AberFqepgd7Xi440ZOCXAP_YHFfnin-cuBZp--5T3wzpVWeM-GZJHOiRjINg",
-     "url": "https://play.google.com/store/apps/details?id=com.animal.hunter.shooting.apex",
-     "genres": [
-      "Casual"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.560166
+     "score": 4.3383784
     },
     {
      "rank": 36,
@@ -18034,7 +18736,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.701695
+     "score": 4.7018213
     },
     {
      "rank": 41,
@@ -18076,7 +18778,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.694242
+     "score": 4.6942964
     },
     {
      "rank": 44,
@@ -18190,7 +18892,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.630585
+     "score": 4.630588
     },
     {
      "rank": 2,
@@ -18218,7 +18920,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.74797
+     "score": 4.747973
     },
     {
      "rank": 4,
@@ -18246,7 +18948,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.694242
+     "score": 4.6942964
     },
     {
      "rank": 6,
@@ -18344,7 +19046,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.857582
+     "score": 4.857597
     },
     {
      "rank": 13,
@@ -18372,7 +19074,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6409354
+     "score": 4.6408854
     },
     {
      "rank": 15,
@@ -18400,7 +19102,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.84804
+     "score": 4.8480673
     },
     {
      "rank": 17,
@@ -18414,7 +19116,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.0535316
+     "score": 4.053586
     },
     {
      "rank": 18,
@@ -18470,7 +19172,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.4804735
+     "score": 4.4804907
     },
     {
      "rank": 22,
@@ -18572,20 +19274,6 @@
     },
     {
      "rank": 29,
-     "id": "dk.tactile.holegame",
-     "name": "Suck it Up™ - Hole Them All",
-     "publisher": "Tactile Games",
-     "icon": "https://play-lh.googleusercontent.com/bAoNv-kZ-yBegPX_-hfe37-0w-vKFt6Vd50_awiMGPie1g8IVodrsHAf_y0Lv8wWQQqC4EE9PWslCJcjY3o5VLk",
-     "url": "https://play.google.com/store/apps/details?id=dk.tactile.holegame",
-     "genres": [
-      "Casual"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.5615616
-    },
-    {
-     "rank": 30,
      "id": "com.game.friends.us",
      "name": "TopTop : Games & Chat",
      "publisher": "Social Game Lab",
@@ -18597,6 +19285,20 @@
      "release_date": "",
      "price": "",
      "score": 4.8163266
+    },
+    {
+     "rank": 30,
+     "id": "dk.tactile.holegame",
+     "name": "Suck it Up™ - Hole Them All",
+     "publisher": "Tactile Games",
+     "icon": "https://play-lh.googleusercontent.com/bAoNv-kZ-yBegPX_-hfe37-0w-vKFt6Vd50_awiMGPie1g8IVodrsHAf_y0Lv8wWQQqC4EE9PWslCJcjY3o5VLk",
+     "url": "https://play.google.com/store/apps/details?id=dk.tactile.holegame",
+     "genres": [
+      "Casual"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.5615616
     },
     {
      "rank": 31,
@@ -18652,7 +19354,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5915027
+     "score": 4.5915236
     },
     {
      "rank": 35,
@@ -18764,7 +19466,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.7655392
+     "score": 3.7658923
     },
     {
      "rank": 43,
@@ -18834,7 +19536,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.725926
+     "score": 4.726331
     },
     {
      "rank": 48,
@@ -18892,7 +19594,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.3812156
+     "score": null
     },
     {
      "rank": 2,
@@ -18906,7 +19608,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.4215686
+     "score": null
     },
     {
      "rank": 3,
@@ -18920,7 +19622,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.910891
+     "score": null
     },
     {
      "rank": 4,
@@ -18934,7 +19636,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.4808745
+     "score": null
     },
     {
      "rank": 5,
@@ -18948,7 +19650,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5763474
+     "score": null
     },
     {
      "rank": 6,
@@ -18962,7 +19664,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.444853
+     "score": null
     },
     {
      "rank": 7,
@@ -18976,7 +19678,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.97
+     "score": null
     },
     {
      "rank": 8,
@@ -18990,7 +19692,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.5533981
+     "score": null
     },
     {
      "rank": 9,
@@ -19004,7 +19706,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.700131
+     "score": null
     },
     {
      "rank": 10,
@@ -19018,7 +19720,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5295753
+     "score": null
     },
     {
      "rank": 11,
@@ -19032,7 +19734,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.480392
+     "score": null
     },
     {
      "rank": 12,
@@ -19046,7 +19748,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.647287
+     "score": null
     },
     {
      "rank": 13,
@@ -19060,7 +19762,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.8350515
+     "score": null
     },
     {
      "rank": 14,
@@ -19074,7 +19776,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.7350426
+     "score": null
     },
     {
      "rank": 15,
@@ -19088,7 +19790,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.3792615
+     "score": null
     },
     {
      "rank": 16,
@@ -19102,38 +19804,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5533133
+     "score": null
     },
     {
      "rank": 17,
-     "id": "io.supercent.pizzaidle",
-     "name": "Pizza Ready!",
-     "publisher": "Supercent, Inc.",
-     "icon": "https://play-lh.googleusercontent.com/hQVsiLENL3GOe26gELbbj-Fy7pzhE0jAigOXjiryTqTZ48c-0O7ZWoTsX2vj0q0u-4Bxcv5KDc3jxWeC6EjcW2E",
-     "url": "https://play.google.com/store/apps/details?id=io.supercent.pizzaidle",
-     "genres": [
-      "Simulation"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.437072
-    },
-    {
-     "rank": 18,
-     "id": "gg.sunday.dog.escape.puzzle",
-     "name": "Dog Escape: Virtual Pet Dog",
-     "publisher": "Sunday.gg",
-     "icon": "https://play-lh.googleusercontent.com/WzCOe-iZveCRZHAVCjFQn3dWGuTaysYTkoML--5wjfhDSkEvne5gnxCtHaufz760oxAul6xoJ2pSPBeYDPE8gA",
-     "url": "https://play.google.com/store/apps/details?id=gg.sunday.dog.escape.puzzle",
-     "genres": [
-      "Simulation"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.397612
-    },
-    {
-     "rank": 19,
      "id": "com.craft.city.blockbuilder.pro",
      "name": "Craft Explore: Block Builder",
      "publisher": "LogicLabs Limited",
@@ -19144,7 +19818,35 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.34
+     "score": null
+    },
+    {
+     "rank": 18,
+     "id": "io.supercent.pizzaidle",
+     "name": "Pizza Ready!",
+     "publisher": "Supercent, Inc.",
+     "icon": "https://play-lh.googleusercontent.com/hQVsiLENL3GOe26gELbbj-Fy7pzhE0jAigOXjiryTqTZ48c-0O7ZWoTsX2vj0q0u-4Bxcv5KDc3jxWeC6EjcW2E",
+     "url": "https://play.google.com/store/apps/details?id=io.supercent.pizzaidle",
+     "genres": [
+      "Simulation"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": null
+    },
+    {
+     "rank": 19,
+     "id": "gg.sunday.dog.escape.puzzle",
+     "name": "Dog Escape: Virtual Pet Dog",
+     "publisher": "Sunday.gg",
+     "icon": "https://play-lh.googleusercontent.com/WzCOe-iZveCRZHAVCjFQn3dWGuTaysYTkoML--5wjfhDSkEvne5gnxCtHaufz760oxAul6xoJ2pSPBeYDPE8gA",
+     "url": "https://play.google.com/store/apps/details?id=gg.sunday.dog.escape.puzzle",
+     "genres": [
+      "Simulation"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": null
     },
     {
      "rank": 20,
@@ -19158,7 +19860,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.847619
+     "score": null
     },
     {
      "rank": 21,
@@ -19172,7 +19874,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.371134
+     "score": null
     },
     {
      "rank": 22,
@@ -19186,7 +19888,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.41
+     "score": null
     },
     {
      "rank": 23,
@@ -19200,7 +19902,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.75
+     "score": null
     },
     {
      "rank": 24,
@@ -19214,7 +19916,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.6201718
+     "score": null
     },
     {
      "rank": 25,
@@ -19228,7 +19930,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.092562
+     "score": null
     },
     {
      "rank": 26,
@@ -19242,7 +19944,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.501894
+     "score": null
     },
     {
      "rank": 27,
@@ -19256,7 +19958,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8316326
+     "score": null
     },
     {
      "rank": 28,
@@ -19270,7 +19972,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.745098
+     "score": null
     },
     {
      "rank": 29,
@@ -19284,7 +19986,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6791444
+     "score": null
     },
     {
      "rank": 30,
@@ -19298,7 +20000,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5123596
+     "score": null
     },
     {
      "rank": 31,
@@ -19312,7 +20014,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.326923
+     "score": null
     },
     {
      "rank": 32,
@@ -19326,7 +20028,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6400094
+     "score": null
     },
     {
      "rank": 33,
@@ -19340,7 +20042,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.774827
+     "score": null
     },
     {
      "rank": 34,
@@ -19354,7 +20056,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.532353
+     "score": null
     },
     {
      "rank": 35,
@@ -19368,7 +20070,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5673075
+     "score": null
     },
     {
      "rank": 36,
@@ -19382,7 +20084,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.513009
+     "score": null
     },
     {
      "rank": 37,
@@ -19396,7 +20098,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.294643
+     "score": null
     },
     {
      "rank": 38,
@@ -19410,7 +20112,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.231235
+     "score": null
     },
     {
      "rank": 39,
@@ -19424,7 +20126,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.28305
+     "score": null
     },
     {
      "rank": 40,
@@ -19438,7 +20140,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.268079
+     "score": null
     },
     {
      "rank": 41,
@@ -19452,7 +20154,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 2.8908107
+     "score": null
     },
     {
      "rank": 42,
@@ -19466,7 +20168,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5047617
+     "score": null
     },
     {
      "rank": 43,
@@ -19480,7 +20182,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.4455447
+     "score": null
     },
     {
      "rank": 44,
@@ -19494,7 +20196,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.307155
+     "score": null
     },
     {
      "rank": 45,
@@ -19508,10 +20210,24 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 3.63
+     "score": null
     },
     {
      "rank": 46,
+     "id": "ai.heyyyy.app",
+     "name": "Heyyyy: Stories that text back",
+     "publisher": "heyyyyAI Inc",
+     "icon": "https://play-lh.googleusercontent.com/lAvfJpR7cD47U55omrKhoL1XYSKsul64IAriUvK6eogpyjAv43FipTKLj41ZxV48ZxOIYX5Ll23sgq8sSJB69dc",
+     "url": "https://play.google.com/store/apps/details?id=ai.heyyyy.app",
+     "genres": [
+      "Simulation"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": null
+    },
+    {
+     "rank": 47,
      "id": "com.skincare.makeup.makeover.asmr.game",
      "name": "Skincare ASMR: Makeover Game",
      "publisher": "CAT Studio",
@@ -19522,10 +20238,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.412409
+     "score": null
     },
     {
-     "rank": 47,
+     "rank": 48,
      "id": "gg.sunday.catescape",
      "name": "Cat Escape: Cat Games & Pets",
      "publisher": "Sunday.gg",
@@ -19536,10 +20252,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.374964
+     "score": null
     },
     {
-     "rank": 48,
+     "rank": 49,
      "id": "com.racinggames_city.car.racing_Free",
      "name": "Car Parking Driving School",
      "publisher": "Racing Games Android - Appsoleut Games",
@@ -19550,10 +20266,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.503297
+     "score": null
     },
     {
-     "rank": 49,
+     "rank": 50,
      "id": "com.SekGames.WaterParkIdle",
      "name": "Waterpark Idle",
      "publisher": "Supercraft",
@@ -19564,21 +20280,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.53271
-    },
-    {
-     "rank": 50,
-     "id": "com.syubestgames.teachersimulator",
-     "name": "Teacher Simulator: Exam Time",
-     "publisher": "Kwalee Ltd",
-     "icon": "https://play-lh.googleusercontent.com/2CGauLh0c69NbHkC6Xv111cQw85ku3MjW5sWv3Y1qmxw6gNAJUmZG8QvmFmYkcsxNsJvnRvkcIPM9BdxyRhFsg",
-     "url": "https://play.google.com/store/apps/details?id=com.syubestgames.teachersimulator",
-     "genres": [
-      "Simulation"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.5038753
+     "score": null
     }
    ],
    "grossing_simulation": [
@@ -19650,7 +20352,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.325144
+     "score": 4.32516
     },
     {
      "rank": 6,
@@ -20046,6 +20748,20 @@
     },
     {
      "rank": 34,
+     "id": "com.outloud.idlefrog",
+     "name": "Frogs Kitchen",
+     "publisher": "OUTLOU:D GAMES",
+     "icon": "https://play-lh.googleusercontent.com/GJzFWgScxizdeQoTGsi66ff7xTeMqEyG5tNJg8fZw073iRR67Atr9-bi-yYElw31ft4yOofbRUW8Wj8CvRli6QM",
+     "url": "https://play.google.com/store/apps/details?id=com.outloud.idlefrog",
+     "genres": [
+      "Simulation"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.45098
+    },
+    {
+     "rank": 35,
      "id": "com.bandainamcoent.gget_WW",
      "name": "SD Gundam G Generation ETERNAL",
      "publisher": "Bandai Namco Entertainment Inc.",
@@ -20059,7 +20775,7 @@
      "score": 4.401877
     },
     {
-     "rank": 35,
+     "rank": 36,
      "id": "com.gamegos.mobile.cafeland",
      "name": "Cafeland - Restaurant Cooking",
      "publisher": "GAMEGOS",
@@ -20071,20 +20787,6 @@
      "release_date": "",
      "price": "",
      "score": 4.5754905
-    },
-    {
-     "rank": 36,
-     "id": "com.outloud.idlefrog",
-     "name": "Frogs Kitchen",
-     "publisher": "OUTLOU:D GAMES",
-     "icon": "https://play-lh.googleusercontent.com/GJzFWgScxizdeQoTGsi66ff7xTeMqEyG5tNJg8fZw073iRR67Atr9-bi-yYElw31ft4yOofbRUW8Wj8CvRli6QM",
-     "url": "https://play.google.com/store/apps/details?id=com.outloud.idlefrog",
-     "genres": [
-      "Simulation"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.45098
     },
     {
      "rank": 37,
@@ -20112,7 +20814,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5352755
+     "score": 4.535541
     },
     {
      "rank": 39,
@@ -20140,7 +20842,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.774827
+     "score": 4.7756042
     },
     {
      "rank": 41,
@@ -20154,7 +20856,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.603624
+     "score": 4.603512
     },
     {
      "rank": 42,
@@ -20280,7 +20982,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.687062
+     "score": 4.687055
     }
    ],
    "free_board": [
@@ -20366,7 +21068,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.551148
+     "score": 4.551152
     },
     {
      "rank": 7,
@@ -20394,7 +21096,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.834655
+     "score": 4.8346696
     },
     {
      "rank": 9,
@@ -20422,7 +21124,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.669316
+     "score": 4.6692863
     },
     {
      "rank": 11,
@@ -20436,10 +21138,24 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.9122934
+     "score": 4.91223
     },
     {
      "rank": 12,
+     "id": "com.heartsnet.clickwood.gp",
+     "name": "Click Wood",
+     "publisher": "Heartsnet",
+     "icon": "https://play-lh.googleusercontent.com/E9W-APtwIYfSjzZAKaXEvL1iJaJ5SzcDXhaLgGoUhCisAggu6CjDeDluaCZpEGe0SlCgfBhttyM2WXNaGarx",
+     "url": "https://play.google.com/store/apps/details?id=com.heartsnet.clickwood.gp",
+     "genres": [
+      "Board"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.5536914
+    },
+    {
+     "rank": 13,
      "id": "com.easybrain.ludo.board.games",
      "name": "Ludo Go! - Dice Board Games",
      "publisher": "Easybrain",
@@ -20453,7 +21169,7 @@
      "score": 4.842676
     },
     {
-     "rank": 13,
+     "rank": 14,
      "id": "com.bigcake.android.chess.offline",
      "name": "Chess",
      "publisher": "Big Cake",
@@ -20465,20 +21181,6 @@
      "release_date": "",
      "price": "",
      "score": 3.8823528
-    },
-    {
-     "rank": 14,
-     "id": "com.heartsnet.clickwood.gp",
-     "name": "Click Wood",
-     "publisher": "Heartsnet",
-     "icon": "https://play-lh.googleusercontent.com/E9W-APtwIYfSjzZAKaXEvL1iJaJ5SzcDXhaLgGoUhCisAggu6CjDeDluaCZpEGe0SlCgfBhttyM2WXNaGarx",
-     "url": "https://play.google.com/store/apps/details?id=com.heartsnet.clickwood.gp",
-     "genres": [
-      "Board"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.553426
     },
     {
      "rank": 15,
@@ -20520,7 +21222,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.909014
+     "score": 4.909142
     },
     {
      "rank": 18,
@@ -20576,7 +21278,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.775771
+     "score": 4.7758007
     },
     {
      "rank": 22,
@@ -20632,7 +21334,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8397164
+     "score": 4.8396974
     },
     {
      "rank": 26,
@@ -20660,7 +21362,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8634615
+     "score": 4.8634987
     },
     {
      "rank": 28,
@@ -20940,7 +21642,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.575296
+     "score": 4.5749364
     },
     {
      "rank": 48,
@@ -20954,7 +21656,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.75641
+     "score": 4.759494
     },
     {
      "rank": 49,
@@ -20968,7 +21670,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8964553
+     "score": 4.8964744
     },
     {
      "rank": 50,
@@ -20998,7 +21700,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.8905654
+     "score": 4.890603
     },
     {
      "rank": 2,
@@ -21012,7 +21714,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.810146
+     "score": 4.8101645
     },
     {
      "rank": 3,
@@ -21040,7 +21742,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.845134
+     "score": 4.845207
     },
     {
      "rank": 5,
@@ -21054,7 +21756,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6113143
+     "score": 4.611289
     },
     {
      "rank": 6,
@@ -21082,7 +21784,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.712288
+     "score": 4.7122703
     },
     {
      "rank": 8,
@@ -21110,24 +21812,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6784434
+     "score": 4.6799283
     },
     {
      "rank": 10,
-     "id": "com.matteljv.uno",
-     "name": "UNO!™",
-     "publisher": "Mattel Game Studios HK Limited",
-     "icon": "https://play-lh.googleusercontent.com/yAn20u0xsnzgIKZTaFGgkPnEOV1LPKh00_rEccAnQeljyXDESWneIl9C28c7JT-petqf7AD_ZlIIDMrYah7p",
-     "url": "https://play.google.com/store/apps/details?id=com.matteljv.uno",
-     "genres": [
-      "Card"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.319968
-    },
-    {
-     "rank": 11,
      "id": "com.gimica.solitaireverse",
      "name": "Solitaire Verse",
      "publisher": "Gimica GmbH",
@@ -21139,6 +21827,20 @@
      "release_date": "",
      "price": "",
      "score": 4.5663834
+    },
+    {
+     "rank": 11,
+     "id": "com.matteljv.uno",
+     "name": "UNO!™",
+     "publisher": "Mattel Game Studios HK Limited",
+     "icon": "https://play-lh.googleusercontent.com/yAn20u0xsnzgIKZTaFGgkPnEOV1LPKh00_rEccAnQeljyXDESWneIl9C28c7JT-petqf7AD_ZlIIDMrYah7p",
+     "url": "https://play.google.com/store/apps/details?id=com.matteljv.uno",
+     "genres": [
+      "Card"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.319968
     },
     {
      "rank": 12,
@@ -21194,7 +21896,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.750549
+     "score": 4.750567
     },
     {
      "rank": 16,
@@ -21250,7 +21952,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.5397353
+     "score": 4.547107
     },
     {
      "rank": 20,
@@ -21320,7 +22022,7 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.6924467
+     "score": 4.6924577
     },
     {
      "rank": 25,
@@ -21394,6 +22096,20 @@
     },
     {
      "rank": 30,
+     "id": "com.game.whatdoyoumeme",
+     "name": "Meme Challenge: Dank Memes",
+     "publisher": "MagicLab",
+     "icon": "https://play-lh.googleusercontent.com/6uL2p61-UySgVlnRt-95Y9h-rTVMSD4PhLKjnfv4ZlodSkqhWX4vjrdzffg548uRMdP3QHvNZcFcpBFh3vhf",
+     "url": "https://play.google.com/store/apps/details?id=com.game.whatdoyoumeme",
+     "genres": [
+      "Card"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.522054
+    },
+    {
+     "rank": 31,
      "id": "com.gimica.spidersolitaire",
      "name": "Spider Solitaire",
      "publisher": "Gimica GmbH",
@@ -21407,7 +22123,7 @@
      "score": 4.494424
     },
     {
-     "rank": 31,
+     "rank": 32,
      "id": "solitaire.solitairemaker.solitaire.klondike.card",
      "name": "Solitaire: Classic Klondike",
      "publisher": "Big Cat Studio - we make brain games",
@@ -21419,20 +22135,6 @@
      "release_date": "",
      "price": "",
      "score": 4.3391304
-    },
-    {
-     "rank": 32,
-     "id": "com.game.whatdoyoumeme",
-     "name": "Meme Challenge: Dank Memes",
-     "publisher": "MagicLab",
-     "icon": "https://play-lh.googleusercontent.com/6uL2p61-UySgVlnRt-95Y9h-rTVMSD4PhLKjnfv4ZlodSkqhWX4vjrdzffg548uRMdP3QHvNZcFcpBFh3vhf",
-     "url": "https://play.google.com/store/apps/details?id=com.game.whatdoyoumeme",
-     "genres": [
-      "Card"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.522054
     },
     {
      "rank": 33,
@@ -21544,10 +22246,24 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.751293
+     "score": 4.7512856
     },
     {
      "rank": 41,
+     "id": "com.spades.solitaire.online.plus.offline.free.card.games",
+     "name": "Spades Solitaire - Card Games",
+     "publisher": "Topy Games",
+     "icon": "https://play-lh.googleusercontent.com/4ywWq5NjkHcTqWRqRY5Zwyu9GqIMWIZzaik6uXsy8Ji_L0nS8HgPF_Ay682xEP8DHbO63g0jSNrXTAghnAgAfQ",
+     "url": "https://play.google.com/store/apps/details?id=com.spades.solitaire.online.plus.offline.free.card.games",
+     "genres": [
+      "Card"
+     ],
+     "release_date": "",
+     "price": "",
+     "score": 4.90498
+    },
+    {
+     "rank": 42,
      "id": "io.thecollectibles.app",
      "name": "The Collectibles: Ripping+Scan",
      "publisher": "thecollectibles.io",
@@ -21561,7 +22277,7 @@
      "score": 4.3365383
     },
     {
-     "rank": 42,
+     "rank": 43,
      "id": "com.satorisysplay.spadesace",
      "name": "Spades Ace",
      "publisher": "SATORISYS PLAY",
@@ -21572,10 +22288,10 @@
      ],
      "release_date": "",
      "price": "",
-     "score": 4.660173
+     "score": 4.659436
     },
     {
-     "rank": 43,
+     "rank": 44,
      "id": "beetles.puzzle.solitaire",
      "name": "Solitaire - Classic Card Games",
      "publisher": "Oakever Games",
@@ -21589,7 +22305,7 @@
      "score": 4.6144557
     },
     {
-     "rank": 44,
+     "rank": 45,
      "id": "com.bigcake.android.spidersolitaire",
      "name": "Daily Spider Solitaire Classic",
      "publisher": "Big Cake",
@@ -21601,20 +22317,6 @@
      "release_date": "",
      "price": "",
      "score": 4.9246736
-    },
-    {
-     "rank": 45,
-     "id": "com.spades.solitaire.online.plus.offline.free.card.games",
-     "name": "Spades Solitaire - Card Games",
-     "publisher": "Topy Games",
-     "icon": "https://play-lh.googleusercontent.com/4ywWq5NjkHcTqWRqRY5Zwyu9GqIMWIZzaik6uXsy8Ji_L0nS8HgPF_Ay682xEP8DHbO63g0jSNrXTAghnAgAfQ",
-     "url": "https://play.google.com/store/apps/details?id=com.spades.solitaire.online.plus.offline.free.card.games",
-     "genres": [
-      "Card"
-     ],
-     "release_date": "",
-     "price": "",
-     "score": 4.9049945
     },
     {
      "rank": 46,

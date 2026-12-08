@@ -353,6 +353,8 @@ def build_model(snapshot: dict, prev: dict | None, archive: list[str] | None = N
 
     free = _enrich(charts.get("free_games", []), prev_charts.get("free_games"), day)
     grossing = _enrich(charts.get("grossing_games", []), prev_charts.get("grossing_games"), day)
+    # Google Play only: Play's own New-releases chart (iOS has real release dates).
+    new_releases = _enrich(charts.get("new_games", []), prev_charts.get("new_games"), day)
 
     new_top, risers = _moves(free)
     g_new_top, g_risers = _moves(grossing)
@@ -419,6 +421,7 @@ def build_model(snapshot: dict, prev: dict | None, archive: list[str] | None = N
         "play_note": play_meta.get("note", ""),
         "free": free,
         "grossing": grossing,
+        "new_releases": new_releases,
         "new_top": new_top,
         "risers": risers,
         "grossing_new_top": g_new_top,
